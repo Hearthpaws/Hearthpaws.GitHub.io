@@ -239,8 +239,9 @@ quotes the old numbers — do not reuse it.
 Read off each CJ listing on 2026-11-29. Weight is the SKU weight CJ quotes; "box" is the supplier's
 package size. Nothing below claims a feature the listing does not state.
 
-- **The Cloud Nest** (`CJYD321660502BY`, 950 g) — round plush bed, 60 cm seat, six colourways, ships
-  compressed. Sold in apricot. No washability or non-slip claim on the listing, so none on the card.
+- **The Cloud Nest** (`CJYD321660502BY`, 950 g) — round plush bed, 60 cm seat, six colourways (sold in
+  apricot), PP-cotton fill, ships compressed. The listing says hand wash only, and the card repeats it.
+  The photo is the supplier's 60 cm shot with its own size annotation on the image.
 - **Triangle Turntable** (`CJMY115147002BY`, 666 g) — ABS triangle base, ball on top, feather that
   sweeps as it rolls; sounding toy. CJ labels the option "Blue" while the description says grey/green
   and the photo shows the grey unit; the card says grey to match the photo.
