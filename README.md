@@ -20,10 +20,15 @@ Open `index.html` in any browser — no build step, no CDN, no third-party scrip
 
 ---
 
-## 1. Product lineup — one supplier, fourteen products
+## 1. Product lineup — one supplier, forty-four products
 
 **Every purchasable item is a CJdropshipping product.** Orders can be fulfilled end-to-end from a
 single CJ account (`CJ6093490`, `chaeminleeandrew@gmail.com`) with no second supplier.
+
+**2026-11-29 — thirty more lines added at the same rule.** Every new SKU below was measured on its CJ
+product page on **2026-11-29** (ship-to United States, cheapest available method, "Total" line), and every
+retail price lands between 4% and 9.5% net. They are grouped in the store by the new filter chips:
+Beds & rest, Toys & play, Feeding & water, Walk & wear, Grooming, Litter & scratch, Travel.
 
 **Pricing rule in force (2026-11-27, user instruction): net margin must be under 10% on every variant.**
 Net = retail × 0.971 − 0.30 (PayPal 2.9% + $0.30) − landed cost. Nothing may sell at a loss, so each
@@ -55,12 +60,43 @@ whole table was re-measured that day, and several landed costs had moved since t
 | 14 | **Knit Trio** — plush set of three | `CJWJWJMR00974-Set` | $3.37 | $7.46 | **$10.83** | $12 | $0.52 | 4.4% |
 | + | **Fountain Filter Refill** (cotton set) | `CJMY174605312LO` | $2.94 | $5.81 | **$8.75** | $10 | $0.66 | 6.6% |
 
+| 15 | **The Cloud Nest** — Apricot, 60 cm | `CJYD321660502BY` | $8.33 | $20.40 | **$28.73** | $32 | $2.04 | 6.4% |
+| 16 | **Triangle Turntable** — Grey, 24 cm | `CJMY115147002BY` | $7.09 | $13.04 | **$20.13** | $22 | $0.93 | 4.2% |
+| 17 | **Lumi Bear** — White | `CJMY100604201AZ` | $9.45 | $7.43 | **$16.88** | $19 | $1.27 | 6.7% |
+| 18 | **Fairy Teaser** — Blue, 48 cm | `CJMY162277804DW` | $1.09 | $5.24 | **$6.33** | $7.5 | $0.65 | 8.7% |
+| 19 | **Zip Tunnel** — Blue, 50 x 25 cm | `CJGY108996001AZ` | $1.51 | $10.66 | **$12.17** | $13.5 | $0.64 | 4.7% |
+| 20 | **Wander Bug** — Green | `CJYZ108100714NM` | $0.96 | $4.88 | **$5.84** | $7 | $0.66 | 9.4% |
+| 21 | **Treat Roller** — Red | `CJGY108275101AZ` | $0.70 | $6.32 | **$7.02** | $8 | $0.45 | 5.6% |
+| 22 | **Peanut Squeak** — 14 x 8 cm | `CJGY122999101AZ` | $1.81 | $6.40 | **$8.21** | $9.5 | $0.71 | 7.5% |
+| 23 | **Frog Friend** — Green frog | `CJYD247730302BY` | $1.84 | $6.96 | **$8.80** | $10 | $0.61 | 6.1% |
+| 24 | **Croc Squeak** — Random colourway, 34 cm | `CJWJWJYZ01974-Random` | $2.10 | $7.17 | **$9.27** | $10.5 | $0.63 | 6.0% |
+| 25 | **Cotton String Toy** — 1 pc | `CJCT262936401AZ` | $1.93 | $6.00 | **$7.93** | $9 | $0.51 | 5.7% |
+| 26 | **Fold &amp; Go Bowl** — Mint green | `CJJJCWGY01325-Green` | $2.81 | $8.55 | **$11.36** | $13 | $0.96 | 7.4% |
+| 27 | **Crate Bowl** — Porcelain bowl | `CJJJJTCF09089-Porcelain bowl` | $2.77 | $10.68 | **$13.45** | $15 | $0.81 | 5.4% |
+| 28 | **Everyday Bowl** — Black | `CJJJCWMY01573-Black` | $1.43 | $8.64 | **$10.07** | $11.5 | $0.80 | 6.9% |
+| 29 | **Mesh Walk Set** — Blue, L | `CJJJCWGY01769-Blue-Large` | $1.67 | $6.24 | **$7.91** | $9 | $0.53 | 5.9% |
+| 30 | **Long Line** — Blue, 4.5 m | `CJGX108884301AZ` | $3.37 | $9.88 | **$13.25** | $15 | $1.01 | 6.8% |
+| 31 | **Step-In Harness** — Black 2XL | `CJJT113861318RI` | $1.82 | $9.41 | **$11.23** | $12.5 | $0.61 | 4.9% |
+| 32 | **Saddle Harness** — Black L | `CJJJCWGX00374-Black-L` | $3.03 | $9.76 | **$12.79** | $14.5 | $0.99 | 6.8% |
+| 33 | **Two-Tone Lead** — Yellow &amp; grey L | `CJJJCWGY01401-Yellow and grey-L` | $2.80 | $5.93 | **$8.73** | $9.75 | $0.44 | 4.5% |
+| 34 | **Two-Way Comb** — Gold, 16.5 cm | `CJJJCWGY03008-Gold` | $0.80 | $5.55 | **$6.35** | $7.5 | $0.63 | 8.4% |
+| 35 | **Dry Towel** — 1 pc | `CJJT235166501AZ` | $2.63 | $6.08 | **$8.71** | $10 | $0.70 | 7.0% |
+| 36 | **Vinyl Training Ball** — Green, 10 cm | `CJJJCWGY02282-Big ball green` | $7.35 | $10.19 | **$17.54** | $19.5 | $1.09 | 5.6% |
+| 37 | **Rope Bone** — Blue, 15 cm | `CJJJCWGY01940-Blue` | $0.72 | $5.55 | **$6.27** | $7.25 | $0.47 | 6.5% |
+| 38 | **Kitten Kit** — Style A, 16 pcs | `CJYZ102700201AZ` | $2.19 | $6.24 | **$8.43** | $9.75 | $0.74 | 7.6% |
+| 39 | **Hollow Bell** — Small | `CJGY120853201AZ` | $0.96 | $6.71 | **$7.67** | $8.75 | $0.53 | 6.0% |
+| 40 | **Balance Bar** — Balance car, black | `CJJJCWMY01481-Balance car black` | $1.90 | $7.25 | **$9.15** | $10.5 | $0.75 | 7.1% |
+| 41 | **Reflective Collar** — Black L | `CJPC355693407GT` | $1.50 | $6.00 | **$7.50** | $8.75 | $0.70 | 8.0% |
+| 42 | **Trail Bowl** — Green, L 19 cm | `CJJT116602701AZ` | $0.96 | $8.64 | **$9.60** | $11 | $0.78 | 7.1% |
+| 43 | **Knit Pup** — Grey, 20 cm | `CJJJCWGY00118-default` | $0.84 | $6.16 | **$7.00** | $8 | $0.47 | 5.8% |
+| 44 | **Paw Wash Cup** — Blue, L | `CJSP370510904DW` | $3.38 | $8.33 | **$11.71** | $13 | $0.61 | 4.7% |
 \* PayPal 2.9% + $0.30 per transaction. **Ad spend is not included, and at these margins there is no
 room for it:** every dollar of paid traffic has to come out of the $0.40–$2.80 left on each order.
 With a ≤10% ceiling the store is deliberately priced at roughly landed cost — it can win on organic
 traffic (Instagram, Pinterest, word of mouth) and on bundles, not on paid acquisition.
 
-**Price history.** 2026-11-27 morning: whole range cut to $49/$59, $49/$54, $24, $15 and a $16 refill
+**Price history.** 2026-11-29: thirty new SKUs added, each at $7–$32 and 4.2–9.4% net (see the table
+above). 2026-11-27 morning: whole range cut to $49/$59, $49/$54, $24, $15 and a $16 refill
 (the "aggressive entry band"). Same day: the user set a **10% net-margin ceiling**, so every price was
 recomputed down again to $28/$35, $34/$39, $14/$13, $7 and a $10 refill, and ten new products were
 added at the same rule. Any Instagram, Pinterest or email copy made before this second cut still
@@ -198,6 +234,66 @@ quotes the old numbers — do not reuse it.
 - **The CJ title still says "squeaky duck"** while the options are elephant, monkey and poodle — the
   store copy was rewritten around the actual animals. Do not copy the CJ title.
 
+### The 2026-11-29 additions — what each one is
+
+Read off each CJ listing on 2026-11-29. Weight is the SKU weight CJ quotes; "box" is the supplier's
+package size. Nothing below claims a feature the listing does not state.
+
+- **The Cloud Nest** (`CJYD321660502BY`, 950 g) — round plush bed, 60 cm seat, six colourways, ships
+  compressed. Sold in apricot. No washability or non-slip claim on the listing, so none on the card.
+- **Triangle Turntable** (`CJMY115147002BY`, 666 g) — ABS triangle base, ball on top, feather that
+  sweeps as it rolls; sounding toy. CJ labels the option "Blue" while the description says grey/green
+  and the photo shows the grey unit; the card says grey to match the photo.
+- **Lumi Bear** (`CJMY100604201AZ`, 245 g) — bear-shaped laser, 5 angles, 2 speeds, 15 min on / 1.5 h
+  rest, 4×AA **or** USB. **Batteries are not in the box.**
+- **Fairy Teaser** (`CJMY162277804DW`, 28 g) — 48 cm feather wand with a bell; four colourways.
+- **Zip Tunnel** (`CJGY108996001AZ`, 132 g) — 50 × 25 cm collapsible polyester tunnel; the 132 g SKU
+  still quotes $10.66 freight because CJ treats it as oversize.
+- **Wander Bug** (`CJYZ108100714NM`, 29 g) — 4.5 cm plastic bug with button cells fitted; fourteen
+  colour codes in the same listing, the card sells the green one photographed.
+- **Hollow Bell** (`CJGY120853201AZ`, 170 g) — hollow plastic ball with a bell, no battery.
+- **Balance Bar** (`CJJJCWMY01481-Balance car black`, 230 g) — weight-driven balance/turntable toy, no
+  battery; twelve styles in the listing, black balance car sold.
+- **Kitten Kit** (`CJYZ102700201AZ`, 140 g) — 16-piece mixed cat toy set, style A.
+- **Treat Roller** (`CJGY108275101AZ`, 145 g) — rubber treat ball. The listing carries a title and no
+  spec sheet, so the card promises only what a treat ball does.
+- **Peanut Squeak** (`CJGY122999101AZ`, 150 g) — TPR peanut 14 × 8 cm with a squeaker.
+- **Frog Friend** (`CJYD247730302BY`, 212 g) — plush frog with roped limbs and a built-in squeaker.
+- **Croc Squeak** (`CJWJWJYZ01974-Random`, 200 g) — 34 cm crocodile plush; **colourway ships at
+  random** (grey / brown / dark green) and the card says so.
+- **Cotton String Toy** (`CJCT262936401AZ`, 100 g) — knotted regenerated-cotton toy, 1 pc.
+- **Vinyl Training Ball** (`CJJJCWGY02282-Big ball green`, 420 g) — 10 cm vinyl treat ball, 4 colours.
+- **Rope Bone** (`CJJJCWGY01940-Blue`, 70 g) — cotton-rope bone, about 15 cm, 5 colours.
+- **Knit Pup** (`CJJJCWGY00118-default`, 135 g) — knitted cloth dog toy; the listing is a title with no
+  spec sheet, so the card stays generic.
+- **Fold & Go Bowl** (`CJJJCWGY01325-Green`, 314 g) — silicone double bowl in a folding frame, 39 × 23.5
+  cm open, 24 × 5 cm folded, with a storage bag.
+- **Crate Bowl** (`CJJJJTCF09089-Porcelain bowl`, 520 g) — pine wall/crate bracket with a lift-out
+  porcelain bowl (stainless is the other option in the same listing).
+- **Everyday Bowl** (`CJJJCWMY01573-Black`, 320 g) — melamine, non-slip base, dishwasher safe, 4 colours.
+- **Trail Bowl** (`CJJT116602701AZ`, 320 g) — collapsible PP + TPR bowl, 19 / 15 / 12 cm sizes; the card
+  sells the 19 cm.
+- **Mesh Walk Set** (`CJJJCWGY01769-Blue-Large`, 140 g) — padded mesh collar + round lead with foam
+  handle, bust 35–50 cm, lead 1.2 m, sized 4–10 kg.
+- **Long Line** (`CJGX108884301AZ`, 470 g) — 4.5 m × 1.2 cm nylon training line, **not retractable**.
+- **Step-In Harness** (`CJJT113861318RI`, 370 g) — polyester step-in harness, XS–XXL, seven colours. The
+  supplier title says "reflective" but the description does not, so the card does not claim it.
+- **Saddle Harness** (`CJJJCWGX00374-Black-L`, 462 g) — mesh-over-sponge saddle chest harness, safety
+  buckle, XS–XL, three colours.
+- **Two-Tone Lead** (`CJJJCWGY01401-Yellow and grey-L`, 120 g) — plain polyester lead, XS–XL.
+- **Reflective Collar** (`CJPC355693407GT`, 100 g) — nylon collar with reflective thread, padded under
+  the buckle, rust-resistant clip, S–XL. Reflective only **when light hits it** — the card says that.
+- **Two-Way Comb** (`CJJJCWGY03008-Gold`, 70 g) — stainless sparse + dense comb, 16.5 cm.
+- **Dry Towel** (`CJJT235166501AZ`, 129 g) — 85% polyester / 15% nylon drying towel, 1 pc.
+- **Paw Wash Cup** (`CJSP370510904DW`, 300 g) — 9 × 11 cm silicone-bristle paw washer with lanyard, for
+  paws up to 2 in; S and L sizes, three colours.
+
+**Not used, and why.** `CJJJCWMY01030` (hex tilted bowl) and `CJPC35569340…` collar siblings were dropped
+after the supplier photo turned out to show a different colour/style than the SKU sold; the 1,686 g
+folding bowl (`CJGY117145601AZ`) and the 1,020 g double bowl (`CJJJCWMY01009`) were dropped because CJ
+freight ($29.42 / $18.72) left no honest retail price. A 6-colour "double bowl rack" (`1361232385315835904`)
+was also dropped: $39.20 freight on the large size.
+
 ## 2. Shipping destinations (measured 2026-11-27)
 
 **Rule in force (user instruction, 2026-11-27):** a country is open only if CJ's freight to it is the
@@ -254,7 +350,7 @@ on the same pages and match the table in §1.
 | **CJdropshipping** (`CJ6093490`) | **Everything on the store** | One account, one saved card (`mastercard 2526`), tracked shipping, 1–4 day processing. Product pages show live inventory and freight to the US. |
 | CJ US warehouse | — | Checked and rejected for these categories (see above). Worth re-checking quarterly — US stock would cut 5–7 days off delivery. |
 
-Rule of thumb: fourteen hero SKUs plus one refill, and **every retail price stays under a 10% net
+Rule of thumb: forty-four hero SKUs plus one refill, and **every retail price stays under a 10% net
 margin** (0% < margin < 10%, target 4–9%). When CJ moves freight or item price, re-check the landed
 cost before anything else: at these margins a $1 freight increase wipes a line out. Cheapest lines to
 re-price first are Knit Trio (4.4%), Pulse Tail (5.5%) and SteamGroom white (6.1%).
@@ -304,7 +400,12 @@ Everything lives in `index.html`.
 - **Images:** one 760 × 760 supplier photo per product in `assets/` — `haven-bed`, `steamgroom`,
   `fountain-life`, `pulse-tail` (cards) plus `harness`, `slow-feeder`, `lick-mat`, `treat-tumbler`,
   `lure-teaser`, `scratch-board`, `litter-mat`, `carrier`, `travel-bottle`, `plush-trio`;
-  `fountain-product.jpg` is the cart thumb for the fountain. Every one is the supplier's own shot of
+  `fountain-product.jpg` is the cart thumb for the fountain. The 2026-11-29 batch:
+  `round-bed`, `tri-turntable`, `laser-bear`, `fairy-teaser`, `cat-tunnel`, `ladybug`, `bell-ball`,
+  `balance-toy`, `cat-toy-set`, `feeder-ball`, `peanut-toy`, `frog-plush`, `croc-plush`, `knot-rope`,
+  `vinyl-ball`, `knot-bone`, `knit-dog-toy`, `fold-bowl`, `crate-bowl`, `melamine-bowl`, `travel-bowl`,
+  `collar-lead`, `long-line`, `stepin-harness`, `saddle-harness`, `two-tone-lead`, `reflect-collar`,
+  `steel-comb`, `dry-towel`, `paw-cup`. Every one is the supplier's own shot of
   the SKU that ships (see the source URLs in the commit message). Replace, never retouch into a
   different colourway.
 - **Colours / type:** CSS custom properties in `:root`.

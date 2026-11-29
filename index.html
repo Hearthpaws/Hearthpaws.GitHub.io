@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HearthPaws — Premium comfort for the pets who wait for you</title>
-<meta name="description" content="HearthPaws makes fourteen quiet upgrades for everyday pet care: the crystal-velvet Haven Bed, SteamGroom misting brush, Stillwater 2 L fountain, a padded harness and lead, slow feeder and lick mat, litter-trapping mat, sisal scratch board, cat carrier, travel water bottle, treat puzzle, feather teaser and knitted plush trio. Free shipping over $50 to the US, Canada, the UK, Japan, South Korea and Singapore · All sales final — no returns or refunds.">
+<meta name="description" content="HearthPaws makes forty-four quiet upgrades for everyday pet care: the crystal-velvet Haven Bed, SteamGroom misting brush, Stillwater 2 L fountain, a padded harness and lead, slow feeder and lick mat, litter-trapping mat, sisal scratch board, cat carrier, travel water bottle, treat puzzle, feather teaser and knitted plush trio. Free shipping over $50 to the US, Canada, the UK, Japan, South Korea and Singapore · All sales final — no returns or refunds.">
 <meta name="p:domain_verify" content="ef33a5e973cd629ea061d76f2ef1e3bd">
 <meta name="theme-color" content="#33452F">
 <link rel="canonical" href="https://hearthpaws.github.io/">
@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="HearthPaws">
 <meta property="og:url" content="https://hearthpaws.github.io/">
 <meta property="og:title" content="HearthPaws — Premium comfort for the pets who wait for you">
-<meta property="og:description" content="Fourteen quiet upgrades for everyday pet care: beds, bowls, walk kit, litter and travel gear, and a few things to chase. Free shipping over $50 to the US, Canada, the UK, Japan, South Korea and Singapore · All sales final — no returns or refunds.">
+<meta property="og:description" content="Forty-four quiet upgrades for everyday pet care: beds, bowls, walk kit, litter and travel gear, and a few things to chase. Free shipping over $50 to the US, Canada, the UK, Japan, South Korea and Singapore · All sales final — no returns or refunds.">
 <meta property="og:image" content="https://hearthpaws.github.io/assets/haven-bed.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2333452F'/%3E%3Cg fill='%23F7F1E6'%3E%3Cellipse cx='16' cy='21' rx='6' ry='4.6'/%3E%3Cellipse cx='9' cy='15' rx='2.6' ry='3.2'/%3E%3Cellipse cx='23' cy='15' rx='2.6' ry='3.2'/%3E%3Cellipse cx='12.5' cy='10' rx='2.3' ry='2.9'/%3E%3Cellipse cx='19.5' cy='10' rx='2.3' ry='2.9'/%3E%3C/g%3E%3C/svg%3E">
@@ -193,6 +193,17 @@
   .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(.85rem,1.4vw,1.25rem)}
   @media (max-width:1080px){.grid{grid-template-columns:1fr 1fr}}
   @media (max-width:640px){.grid{grid-template-columns:1fr}}
+  .shop-tools{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:0 0 clamp(1.1rem,2vw,1.6rem)}
+  .chip{
+    border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+    border-radius:999px;padding:.5rem .95rem;font-size:.82rem;font-weight:550;letter-spacing:.01em;
+    transition:background .2s,color .2s,border-color .2s,transform .2s;
+  }
+  .chip:hover{transform:translateY(-1px);border-color:var(--sand-2)}
+  .chip[aria-pressed="true"]{background:var(--moss);border-color:var(--moss);color:#F7F1E6}
+  .shop-count{margin-left:auto;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .card[hidden]{display:none}
+  @media (max-width:640px){.shop-count{margin-left:0;width:100%}}
   .card{
     position:relative;display:flex;flex-direction:column;
     background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
@@ -659,14 +670,26 @@
       <div class="section-head">
         <div>
           <p class="eyebrow">The collection</p>
-          <h2>Fourteen pieces. Every day, well used.</h2>
-          <p class="lede">Every piece here has to solve a real, repeatable problem — and be something we would put in our own homes.</p>
+          <h2>Forty-four pieces. Every day, well used.</h2>
+          <p class="lede">Every piece here has to solve a real, repeatable problem — and be something we would put in our own homes. Filter by the part of the day you are shopping for.</p>
         </div>
+      </div>
+
+      <div class="shop-tools" id="shopFilters" role="group" aria-label="Filter the collection">
+        <button type="button" class="chip" data-cat="all" aria-pressed="true">Everything</button>
+        <button type="button" class="chip" data-cat="rest" aria-pressed="false">Beds &amp; rest</button>
+        <button type="button" class="chip" data-cat="play" aria-pressed="false">Toys &amp; play</button>
+        <button type="button" class="chip" data-cat="feeding" aria-pressed="false">Feeding &amp; water</button>
+        <button type="button" class="chip" data-cat="walk" aria-pressed="false">Walk &amp; wear</button>
+        <button type="button" class="chip" data-cat="groom" aria-pressed="false">Grooming</button>
+        <button type="button" class="chip" data-cat="litter" aria-pressed="false">Litter &amp; scratch</button>
+        <button type="button" class="chip" data-cat="travel" aria-pressed="false">Travel</button>
+        <span class="shop-count" id="shopCount" aria-live="polite">44 pieces</span>
       </div>
 
       <div class="grid" id="productGrid">
         <!-- The Haven Bed -->
-        <article class="card reveal" data-product="bed">
+        <article class="card reveal" data-product="bed" data-cat="rest">
           <div class="card-media">
             <span class="badge">Best seller</span>
             <img src="assets/haven-bed.jpg" width="760" height="760" loading="lazy" alt="A grey crystal-velvet Haven Bed with a cat curled asleep inside">
@@ -701,7 +724,7 @@
         </article>
 
         <!-- SteamGroom -->
-        <article class="card reveal" data-product="groom">
+        <article class="card reveal" data-product="groom" data-cat="groom">
           <div class="card-media">
             <span class="badge">Shedding season pick</span>
             <img src="assets/steamgroom.jpg" width="760" height="760" loading="lazy" alt="The SteamGroom misting brush: steel needles, a water tank in the head, and UVC light running as it combs">
@@ -735,7 +758,7 @@
         </article>
 
         <!-- Stillwater -->
-        <article class="card reveal" data-product="fountain">
+        <article class="card reveal" data-product="fountain" data-cat="feeding">
           <div class="card-media">
             <span class="badge">New</span>
             <img src="assets/fountain-life.jpg" width="760" height="760" loading="lazy" alt="A cat drinking from the Stillwater fountain, a 304 stainless top over a clear 2 litre tank">
@@ -769,7 +792,7 @@
         </article>
 
         <!-- The Pulse Tail -->
-        <article class="card reveal" data-product="pulse">
+        <article class="card reveal" data-product="pulse" data-cat="play">
           <div class="card-media">
             <span class="badge">Everyday play</span>
             <img src="assets/pulse-tail.jpg" width="760" height="760" loading="lazy" alt="The Pulse Tail: a red PC-and-silicone cat ball on a clear base, its soft red tail swinging as a tabby reaches for it">
@@ -801,7 +824,7 @@
         </article>
 
         <!-- Trailhead Harness & Lead -->
-        <article class="card reveal" data-product="harness">
+        <article class="card reveal" data-product="harness" data-cat="walk">
           <div class="card-media">
             <span class="badge">Walk kit</span>
             <img src="assets/harness.jpg" width="760" height="760" loading="lazy" alt="A blue and mustard padded nylon harness with its matching lead and metal snap hook">
@@ -830,7 +853,7 @@
         </article>
 
         <!-- Stillwater Maze Bowl -->
-        <article class="card reveal" data-product="slowfeeder">
+        <article class="card reveal" data-product="slowfeeder" data-cat="feeding">
           <div class="card-media">
             <img src="assets/slow-feeder.jpg" width="760" height="760" loading="lazy" alt="A green fish-shaped slow feeder bowl with raised ridges and channels">
           </div>
@@ -858,7 +881,7 @@
         </article>
 
         <!-- Fish Lick Mat -->
-        <article class="card reveal" data-product="lickmat">
+        <article class="card reveal" data-product="lickmat" data-cat="feeding">
           <div class="card-media">
             <img src="assets/lick-mat.jpg" width="760" height="760" loading="lazy" alt="A teal fish-shaped silicone lick mat with wavy grooves">
           </div>
@@ -886,7 +909,7 @@
         </article>
 
         <!-- Tumble Treat -->
-        <article class="card reveal" data-product="tumbler">
+        <article class="card reveal" data-product="tumbler" data-cat="play">
           <div class="card-media">
             <img src="assets/treat-tumbler.jpg" width="760" height="760" loading="lazy" alt="A teal and yellow treat-dispensing tumbler ball, one of its clear chambers filled with kibble">
           </div>
@@ -914,7 +937,7 @@
         </article>
 
         <!-- Lure Pod -->
-        <article class="card reveal" data-product="teaser">
+        <article class="card reveal" data-product="teaser" data-cat="play">
           <div class="card-media">
             <img src="assets/lure-teaser.jpg" width="760" height="760" loading="lazy" alt="A pink Lure Pod teaser base with a swinging feather wand and a laser dot, with a grey cat watching">
           </div>
@@ -942,7 +965,7 @@
         </article>
 
         <!-- Sisal Scratch Mat -->
-        <article class="card reveal" data-product="scratch">
+        <article class="card reveal" data-product="scratch" data-cat="litter">
           <div class="card-media">
             <img src="assets/scratch-board.jpg" width="760" height="760" loading="lazy" alt="A natural sisal scratch mat laid over the arm of a sofa, with a grey cat resting on it">
           </div>
@@ -970,7 +993,7 @@
         </article>
 
         <!-- Litter Trap Mat -->
-        <article class="card reveal" data-product="litter">
+        <article class="card reveal" data-product="litter" data-cat="litter">
           <div class="card-media">
             <img src="assets/litter-mat.jpg" width="760" height="760" loading="lazy" alt="A grey honeycomb litter-trapping mat in front of a litter tray, with a tabby cat stepping off it">
           </div>
@@ -998,7 +1021,7 @@
         </article>
 
         <!-- Carry-Out Cat Bag -->
-        <article class="card reveal" data-product="carrier">
+        <article class="card reveal" data-product="carrier" data-cat="travel">
           <div class="card-media">
             <span class="badge">New</span>
             <img src="assets/carrier.jpg" width="760" height="760" loading="lazy" alt="A grey Oxford-cloth cat carrier with mesh panels and webbing handles, shown with a cat looking out">
@@ -1027,7 +1050,7 @@
         </article>
 
         <!-- TrailSip Bottle -->
-        <article class="card reveal" data-product="bottle">
+        <article class="card reveal" data-product="bottle" data-cat="travel">
           <div class="card-media">
             <img src="assets/travel-bottle.jpg" width="760" height="760" loading="lazy" alt="A compact grey and blue travel water bottle with a fold-out drinking trough">
           </div>
@@ -1055,7 +1078,7 @@
         </article>
 
         <!-- Knit Trio -->
-        <article class="card reveal" data-product="plush">
+        <article class="card reveal" data-product="plush" data-cat="play">
           <div class="card-media">
             <img src="assets/plush-trio.jpg" width="760" height="760" loading="lazy" alt="Three knitted plush dog toys — a grey elephant, a cream poodle and a brown monkey">
           </div>
@@ -1074,6 +1097,817 @@
             </div>
             <div class="card-actions">
               <button class="btn-add" data-add="plush">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- The Cloud Nest -->
+        <article class="card reveal" data-product="round-bed" data-cat="rest">
+          <div class="card-media">
+            <img src="assets/round-bed.jpg" width="760" height="760" loading="lazy" alt="The Cloud Nest &mdash; Round plush bed · 60 cm">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>The Cloud Nest</h3>
+              <p class="card-sub">Round plush bed &middot; 60 cm</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$32</span>
+            </div>
+            <p class="desc">A deep, round bed in short-pile plush over PP cotton, with a rim high enough for a chin to rest on. The 60 cm seat suits a cat or a small dog, and it ships compressed, so give it a day to loft.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Apricot &middot; 60 cm</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="round-bed">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Triangle Turntable -->
+        <article class="card reveal" data-product="tri-turntable" data-cat="play">
+          <div class="card-media">
+            <img src="assets/tri-turntable.jpg" width="760" height="760" loading="lazy" alt="Triangle Turntable &mdash; Battery turntable · feather wand">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Triangle Turntable</h3>
+              <p class="card-sub">Battery turntable &middot; feather wand</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$22</span>
+            </div>
+            <p class="desc">An ABS triangle with a weighted ball on top and a feather that sweeps the play surface as the ball rolls. Battery powered, so the game carries on after you sit down, and the plastic wipes clean.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Grey &middot; 24 &times; 24 cm</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="tri-turntable">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Lumi Bear -->
+        <article class="card reveal" data-product="laser-bear" data-cat="play">
+          <div class="card-media">
+            <img src="assets/laser-bear.jpg" width="760" height="760" loading="lazy" alt="Lumi Bear &mdash; Auto laser · 5 angles">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Lumi Bear</h3>
+              <p class="card-sub">Auto laser &middot; 5 angles</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$19</span>
+            </div>
+            <p class="desc">A bear-shaped laser that sweeps a red dot across the floor at five different angles and two speeds. It runs fifteen minutes, rests for an hour and a half, then starts again; four AA batteries or USB power, batteries not included.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">White &middot; 7 &times; 7 &times; 18.5 cm</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="laser-bear">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Fairy Teaser -->
+        <article class="card reveal" data-product="fairy-teaser" data-cat="play">
+          <div class="card-media">
+            <img src="assets/fairy-teaser.jpg" width="760" height="760" loading="lazy" alt="Fairy Teaser &mdash; Feather wand · bell">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Fairy Teaser</h3>
+              <p class="card-sub">Feather wand &middot; bell</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$7.50</span>
+            </div>
+            <p class="desc">A slim 48 cm wand with soft feathers and a little bell at the tip &mdash; the toy that gets a kitten across a room in ten seconds. Four colourways; put it out of reach when you stop, or it becomes a snack.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Blue &middot; 48 cm</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="fairy-teaser">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Zip Tunnel -->
+        <article class="card reveal" data-product="cat-tunnel" data-cat="play">
+          <div class="card-media">
+            <img src="assets/cat-tunnel.jpg" width="760" height="760" loading="lazy" alt="Zip Tunnel &mdash; Collapsible tunnel · 50 cm">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Zip Tunnel</h3>
+              <p class="card-sub">Collapsible tunnel &middot; 50 cm</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$13.50</span>
+            </div>
+            <p class="desc">A spring-steel tunnel that folds flat in a second and pops back into a 50 cm tube. Cats sprint through it, sleep in it and ambush each other from it; the polyester shell wipes down.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Blue &middot; 50 &times; 25 cm</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="cat-tunnel">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Wander Bug -->
+        <article class="card reveal" data-product="ladybug" data-cat="play">
+          <div class="card-media">
+            <img src="assets/ladybug.jpg" width="760" height="760" loading="lazy" alt="Wander Bug &mdash; Battery bug · 4.5 cm">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Wander Bug</h3>
+              <p class="card-sub">Battery bug &middot; 4.5 cm</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$7</span>
+            </div>
+            <p class="desc">A 4.5 cm plastic ladybug that scuttles away the moment a paw touches it, which is usually all the invitation a cat needs. Button cells come fitted; pick it up and it stops.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Green &middot; 4.5 cm</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="ladybug">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Treat Roller -->
+        <article class="card reveal" data-product="feeder-ball" data-cat="play">
+          <div class="card-media">
+            <img src="assets/feeder-ball.jpg" width="760" height="760" loading="lazy" alt="Treat Roller &mdash; Rubber ball · slow feeder">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Treat Roller</h3>
+              <p class="card-sub">Rubber ball &middot; slow feeder</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$8</span>
+            </div>
+            <p class="desc">A rubber ball that gives kibble back as it rolls, so a gulper has to chase dinner around the kitchen instead of finishing it in thirty seconds. Rinses under the tap.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Red &middot; one size</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="feeder-ball">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Peanut Squeak -->
+        <article class="card reveal" data-product="peanut-toy" data-cat="play">
+          <div class="card-media">
+            <img src="assets/peanut-toy.jpg" width="760" height="760" loading="lazy" alt="Peanut Squeak &mdash; TPR · squeaker · 14 cm">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Peanut Squeak</h3>
+              <p class="card-sub">TPR &middot; squeaker &middot; 14 cm</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$9.50</span>
+            </div>
+            <p class="desc">A TPR peanut, 14 cm end to end, with a squeaker in the middle and a texture that a puppy can get its back teeth into without shredding it in an afternoon.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">As shown &middot; 14 &times; 8 cm</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="peanut-toy">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Frog Friend -->
+        <article class="card reveal" data-product="frog-plush" data-cat="play">
+          <div class="card-media">
+            <img src="assets/frog-plush.jpg" width="760" height="760" loading="lazy" alt="Frog Friend &mdash; Plush · built-in squeaker">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Frog Friend</h3>
+              <p class="card-sub">Plush &middot; built-in squeaker</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$10</span>
+            </div>
+            <p class="desc">A green plush frog with long rope limbs knotted at the ends &mdash; something to grab, shake and carry about. The squeaker sits in the body; the rope legs take the tugging.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Green frog</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="frog-plush">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Croc Squeak -->
+        <article class="card reveal" data-product="croc-plush" data-cat="play">
+          <div class="card-media">
+            <img src="assets/croc-plush.jpg" width="760" height="760" loading="lazy" alt="Croc Squeak &mdash; Plush · 34 cm · random colour">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Croc Squeak</h3>
+              <p class="card-sub">Plush &middot; 34 cm &middot; random colour</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$10.50</span>
+            </div>
+            <p class="desc">A 34 cm crocodile in pineapple velvet with linen scales, built to be shaken. The colourway ships at random from grey, brown and dark green &mdash; we can't pick one for you.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Random colourway &middot; 34 cm</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="croc-plush">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Cotton String Toy -->
+        <article class="card reveal" data-product="knot-rope" data-cat="play">
+          <div class="card-media">
+            <img src="assets/knot-rope.jpg" width="760" height="760" loading="lazy" alt="Cotton String Toy &mdash; Cotton · knotted · 1 pc">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Cotton String Toy</h3>
+              <p class="card-sub">Cotton &middot; knotted &middot; 1 pc</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$9</span>
+            </div>
+            <p class="desc">A knotted cotton-string toy on a card: the old-fashioned kind that survives a tug-of-war. One piece per pack.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">1 pc</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="knot-rope">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Fold and Go Bowl -->
+        <article class="card reveal" data-product="fold-bowl" data-cat="feeding">
+          <div class="card-media">
+            <img src="assets/fold-bowl.jpg" width="760" height="760" loading="lazy" alt="Fold and Go Bowl &mdash; Silicone · two bowls · bag">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Fold &amp; Go Bowl</h3>
+              <p class="card-sub">Silicone &middot; two bowls &middot; bag</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$13</span>
+            </div>
+            <p class="desc">Two silicone bowls in one folding frame that closes to the size of a paperback, with a storage bag. For the car, the park, or the bottom of a rucksack.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Mint green &middot; 39 &times; 23.5 cm open</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="fold-bowl">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Crate Bowl -->
+        <article class="card reveal" data-product="crate-bowl" data-cat="feeding">
+          <div class="card-media">
+            <img src="assets/crate-bowl.jpg" width="760" height="760" loading="lazy" alt="Crate Bowl &mdash; Pine mount · porcelain bowl">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Crate Bowl</h3>
+              <p class="card-sub">Pine mount &middot; porcelain bowl</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$15</span>
+            </div>
+            <p class="desc">A pine bracket that bolts to a crate or a run, with a porcelain bowl sitting in it so a dog can drink without standing in its own bowl. The bowl lifts straight out to fill and wash.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Porcelain bowl</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="crate-bowl">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Everyday Bowl -->
+        <article class="card reveal" data-product="melamine-bowl" data-cat="feeding">
+          <div class="card-media">
+            <img src="assets/melamine-bowl.jpg" width="760" height="760" loading="lazy" alt="Everyday Bowl &mdash; Melamine · non-slip">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Everyday Bowl</h3>
+              <p class="card-sub">Melamine &middot; non-slip</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$11.50</span>
+            </div>
+            <p class="desc">A melamine bowl with a non-slip base and a wide, shallow profile that suits a cat's whiskers better than a deep dish. Dishwasher safe, four colours.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Black</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="melamine-bowl">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Mesh Walk Set -->
+        <article class="card reveal" data-product="collar-lead" data-cat="walk">
+          <div class="card-media">
+            <img src="assets/collar-lead.jpg" width="760" height="760" loading="lazy" alt="Mesh Walk Set &mdash; Collar and lead · 4&ndash;10 kg">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Mesh Walk Set</h3>
+              <p class="card-sub">Collar and lead &middot; 4&ndash;10 kg</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$9</span>
+            </div>
+            <p class="desc">A padded mesh collar with a matching round lead and a foam handle, sized for a dog in the 4&ndash;10 kg band. The collar closes with a quick buckle; the lead is 1.2 m.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Blue &middot; L (bust 35&ndash;50 cm)</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="collar-lead">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Long Line -->
+        <article class="card reveal" data-product="long-line" data-cat="walk">
+          <div class="card-media">
+            <img src="assets/long-line.jpg" width="760" height="760" loading="lazy" alt="Long Line &mdash; 4.5 m nylon · training">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Long Line</h3>
+              <p class="card-sub">4.5 m nylon &middot; training</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$15</span>
+            </div>
+            <p class="desc">A 4.5 m nylon long line for recall practice in a park &mdash; long enough to let a dog run, short enough to step on. A plain strap with a clip, not a retractable lead.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Blue &middot; 4.5 m &times; 1.2 cm</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="long-line">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Step-In Harness -->
+        <article class="card reveal" data-product="stepin-harness" data-cat="walk">
+          <div class="card-media">
+            <img src="assets/stepin-harness.jpg" width="760" height="760" loading="lazy" alt="Step-In Harness &mdash; Polyester · XS&ndash;XXL">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Step-In Harness</h3>
+              <p class="card-sub">Polyester &middot; XS&ndash;XXL</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$12.50</span>
+            </div>
+            <p class="desc">A step-in harness in polyester webbing: the dog steps in, one clip closes it over the back, and the ring sits between the shoulders. Seven colours, XS to XXL.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Black &middot; 2XL</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="stepin-harness">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Saddle Harness -->
+        <article class="card reveal" data-product="saddle-harness" data-cat="walk">
+          <div class="card-media">
+            <img src="assets/saddle-harness.jpg" width="760" height="760" loading="lazy" alt="Saddle Harness &mdash; Mesh-padded · XS&ndash;XL">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Saddle Harness</h3>
+              <p class="card-sub">Mesh-padded &middot; XS&ndash;XL</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$14.50</span>
+            </div>
+            <p class="desc">A saddle-shaped chest harness with breathable mesh over sponge, a safety buckle and a D-ring on the back. Three colourways, XS to XL.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Black &middot; L</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="saddle-harness">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Two-Tone Lead -->
+        <article class="card reveal" data-product="two-tone-lead" data-cat="walk">
+          <div class="card-media">
+            <img src="assets/two-tone-lead.jpg" width="760" height="760" loading="lazy" alt="Two-Tone Lead &mdash; Polyester · XS&ndash;XL">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Two-Tone Lead</h3>
+              <p class="card-sub">Polyester &middot; XS&ndash;XL</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$9.75</span>
+            </div>
+            <p class="desc">A plain polyester walking lead in yellow and grey, with a clip at one end and a loop at the other. No padding, no spring &mdash; just a lead that matches the harness.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Yellow and grey &middot; L</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="two-tone-lead">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Two-Way Comb -->
+        <article class="card reveal" data-product="steel-comb" data-cat="groom">
+          <div class="card-media">
+            <img src="assets/steel-comb.jpg" width="760" height="760" loading="lazy" alt="Two-Way Comb &mdash; Stainless · sparse and dense">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Two-Way Comb</h3>
+              <p class="card-sub">Stainless &middot; sparse and dense</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$7.50</span>
+            </div>
+            <p class="desc">A stainless comb with a sparse side and a dense side: the coarse teeth lift a mat without dragging, the fine side finishes the coat. 16.5 cm, gold finish.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Gold &middot; 16.5 cm</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="steel-comb">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Dry Towel -->
+        <article class="card reveal" data-product="dry-towel" data-cat="groom">
+          <div class="card-media">
+            <img src="assets/dry-towel.jpg" width="760" height="760" loading="lazy" alt="Dry Towel &mdash; Polyester-nylon · 1 pc">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Dry Towel</h3>
+              <p class="card-sub">Polyester-nylon &middot; 1 pc</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$10</span>
+            </div>
+            <p class="desc">A quick-drying towel in 85% polyester and 15% nylon &mdash; it soaks up more than cotton and wrings out almost dry. For the walk home in the rain.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">1 pc</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="dry-towel">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Vinyl Training Ball -->
+        <article class="card reveal" data-product="vinyl-ball" data-cat="play">
+          <div class="card-media">
+            <img src="assets/vinyl-ball.jpg" width="760" height="760" loading="lazy" alt="Vinyl Training Ball &mdash; 10 cm · treat ball">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Vinyl Training Ball</h3>
+              <p class="card-sub">10 cm &middot; treat ball</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$19.50</span>
+            </div>
+            <p class="desc">A 10 cm vinyl ball that takes treats pushed through the opening and gives them back as it rolls. Bite resistant, and it bounces, which is most of the point.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Green &middot; 10 cm</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="vinyl-ball">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Rope Bone -->
+        <article class="card reveal" data-product="knot-bone" data-cat="play">
+          <div class="card-media">
+            <img src="assets/knot-bone.jpg" width="760" height="760" loading="lazy" alt="Rope Bone &mdash; Cotton · 15 cm">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Rope Bone</h3>
+              <p class="card-sub">Cotton &middot; 15 cm</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$7.25</span>
+            </div>
+            <p class="desc">A cotton-rope bone about 15 cm long, knotted at both ends, for the kind of chewing that ruins softer toys by lunchtime.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Blue &middot; 15 cm</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="knot-bone">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Kitten Kit -->
+        <article class="card reveal" data-product="cat-toy-set" data-cat="play">
+          <div class="card-media">
+            <img src="assets/cat-toy-set.jpg" width="760" height="760" loading="lazy" alt="Kitten Kit &mdash; 16 pieces · feathers and bells">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Kitten Kit</h3>
+              <p class="card-sub">16 pieces &middot; feathers and bells</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$9.75</span>
+            </div>
+            <p class="desc">Sixteen small toys in one box &mdash; feather wands, sisal balls, springs and bells &mdash; enough variety that a kitten can lose one and still have fifteen.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Style A &middot; 16 pcs</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="cat-toy-set">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Hollow Bell -->
+        <article class="card reveal" data-product="bell-ball" data-cat="play">
+          <div class="card-media">
+            <img src="assets/bell-ball.jpg" width="760" height="760" loading="lazy" alt="Hollow Bell &mdash; Hollow ball · ringing bell">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Hollow Bell</h3>
+              <p class="card-sub">Hollow ball &middot; ringing bell</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$8.75</span>
+            </div>
+            <p class="desc">A hollow plastic ball with a bell inside &mdash; small enough to bat across a floor, light enough to roll on a low-pile rug. No batteries, no settings, just the bell.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Small</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="bell-ball">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Balance Bar -->
+        <article class="card reveal" data-product="balance-toy" data-cat="play">
+          <div class="card-media">
+            <img src="assets/balance-toy.jpg" width="760" height="760" loading="lazy" alt="Balance Bar &mdash; Weight-driven · no battery">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Balance Bar</h3>
+              <p class="card-sub">Weight-driven &middot; no battery</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$10.50</span>
+            </div>
+            <p class="desc">A seesaw of a toy: the cat bats one end, the counterweight swings the other, and the top spins as it goes. Nothing to charge &mdash; the weight does the work. Twelve styles on the supplier's list; this is the black balance car.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Balance car &middot; black</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="balance-toy">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Reflective Collar -->
+        <article class="card reveal" data-product="reflect-collar" data-cat="walk">
+          <div class="card-media">
+            <img src="assets/reflect-collar.jpg" width="760" height="760" loading="lazy" alt="Reflective Collar &mdash; Nylon · padded · S&ndash;XL">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Reflective Collar</h3>
+              <p class="card-sub">Nylon &middot; padded &middot; S&ndash;XL</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$8.75</span>
+            </div>
+            <p class="desc">A nylon webbing collar with reflective thread woven through it, a rust-resistant clip and padding under the buckle. The reflection shows when light hits it &mdash; a torch or a headlight, not the dark. Black, S to XL.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Black &middot; L</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="reflect-collar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Trail Bowl -->
+        <article class="card reveal" data-product="travel-bowl" data-cat="feeding">
+          <div class="card-media">
+            <img src="assets/travel-bowl.jpg" width="760" height="760" loading="lazy" alt="Trail Bowl &mdash; Collapsible · PP + TPR">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Trail Bowl</h3>
+              <p class="card-sub">Collapsible &middot; PP + TPR</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$11</span>
+            </div>
+            <p class="desc">A collapsible bowl that presses flat to a couple of centimetres and clips to a lead or a bag. PP rim, TPR body; sold in the 19 cm size.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Green &middot; L (19 cm)</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="travel-bowl">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Knit Pup -->
+        <article class="card reveal" data-product="knit-dog-toy" data-cat="play">
+          <div class="card-media">
+            <img src="assets/knit-dog-toy.jpg" width="760" height="760" loading="lazy" alt="Knit Pup &mdash; Knitted cloth · 20 cm">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Knit Pup</h3>
+              <p class="card-sub">Knitted cloth &middot; 20 cm</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$8</span>
+            </div>
+            <p class="desc">A small knitted animal in grey yarn with floppy ears and legs &mdash; light enough to carry around, soft enough to sleep next to.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Grey &middot; 20 cm</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="knit-dog-toy">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
+                Add to bag
+              </button>
+              <span class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6"/></svg>Tracked delivery &middot; 5-11 days</span>
+            </div>
+          </div>
+        </article>
+        <!-- Paw Wash Cup -->
+        <article class="card reveal" data-product="paw-cup" data-cat="groom">
+          <div class="card-media">
+            <img src="assets/paw-cup.jpg" width="760" height="760" loading="lazy" alt="Paw Wash Cup &mdash; Silicone bristles · small paws">
+          </div>
+          <div class="card-body">
+            <div>
+              <h3>Paw Wash Cup</h3>
+              <p class="card-sub">Silicone bristles &middot; small paws</p>
+            </div>
+            <div class="price-row">
+              <span class="price" data-price>$13</span>
+            </div>
+            <p class="desc">A cup of soft silicone bristles: water in, paw in, twist, and the mud comes off before it reaches the hall floor. Sized for small dogs and cats with paws up to 2 in, with a lanyard for the car.</p>
+            <div class="variant">
+              <span>Variant</span>
+              <div class="fixed-var">Blue &middot; L (9 &times; 11 cm)</div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-add" data-add="paw-cup">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.8a3 3 0 0 1 6 0V8"/></svg>
                 Add to bag
               </button>
@@ -1446,6 +2280,216 @@
       variants: [ { id: "set", label: "Set of three", price: 12, compare: 0,
                     sku: "CJWJWJMR00974-Set", landed: 10.83 } ]
     },
+    "round-bed": {
+      name: "The Cloud Nest",
+      art: "round-bed",
+      cat: "rest",
+      variants: [ { id: "one", label: "Apricot · 60 cm", price: 32, compare: 0,
+                    sku: "CJYD321660502BY", landed: 28.73 } ]
+    },
+    "tri-turntable": {
+      name: "Triangle Turntable",
+      art: "tri-turntable",
+      cat: "play",
+      variants: [ { id: "one", label: "Grey · 24 × 24 cm", price: 22, compare: 0,
+                    sku: "CJMY115147002BY", landed: 20.13 } ]
+    },
+    "laser-bear": {
+      name: "Lumi Bear",
+      art: "laser-bear",
+      cat: "play",
+      variants: [ { id: "one", label: "White · 7 × 7 × 18.5 cm", price: 19, compare: 0,
+                    sku: "CJMY100604201AZ", landed: 16.88 } ]
+    },
+    "fairy-teaser": {
+      name: "Fairy Teaser",
+      art: "fairy-teaser",
+      cat: "play",
+      variants: [ { id: "one", label: "Blue · 48 cm", price: 7.5, compare: 0,
+                    sku: "CJMY162277804DW", landed: 6.33 } ]
+    },
+    "cat-tunnel": {
+      name: "Zip Tunnel",
+      art: "cat-tunnel",
+      cat: "play",
+      variants: [ { id: "one", label: "Blue · 50 × 25 cm", price: 13.5, compare: 0,
+                    sku: "CJGY108996001AZ", landed: 12.17 } ]
+    },
+    ladybug: {
+      name: "Wander Bug",
+      art: "ladybug",
+      cat: "play",
+      variants: [ { id: "one", label: "Green · 4.5 cm", price: 7, compare: 0,
+                    sku: "CJYZ108100714NM", landed: 5.84 } ]
+    },
+    "feeder-ball": {
+      name: "Treat Roller",
+      art: "feeder-ball",
+      cat: "play",
+      variants: [ { id: "one", label: "Red · one size", price: 8, compare: 0,
+                    sku: "CJGY108275101AZ", landed: 7.02 } ]
+    },
+    "peanut-toy": {
+      name: "Peanut Squeak",
+      art: "peanut-toy",
+      cat: "play",
+      variants: [ { id: "one", label: "As shown · 14 × 8 cm", price: 9.5, compare: 0,
+                    sku: "CJGY122999101AZ", landed: 8.21 } ]
+    },
+    "frog-plush": {
+      name: "Frog Friend",
+      art: "frog-plush",
+      cat: "play",
+      variants: [ { id: "one", label: "Green frog", price: 10, compare: 0,
+                    sku: "CJYD247730302BY", landed: 8.80 } ]
+    },
+    "croc-plush": {
+      name: "Croc Squeak",
+      art: "croc-plush",
+      cat: "play",
+      variants: [ { id: "one", label: "Random colourway · 34 cm", price: 10.5, compare: 0,
+                    sku: "CJWJWJYZ01974-Random", landed: 9.27 } ]
+    },
+    "knot-rope": {
+      name: "Cotton String Toy",
+      art: "knot-rope",
+      cat: "play",
+      variants: [ { id: "one", label: "1 pc", price: 9, compare: 0,
+                    sku: "CJCT262936401AZ", landed: 7.93 } ]
+    },
+    "fold-bowl": {
+      name: "Fold & Go Bowl",
+      art: "fold-bowl",
+      cat: "feeding",
+      variants: [ { id: "one", label: "Mint green · 39 × 23.5 cm open", price: 13, compare: 0,
+                    sku: "CJJJCWGY01325-Green", landed: 11.36 } ]
+    },
+    "crate-bowl": {
+      name: "Crate Bowl",
+      art: "crate-bowl",
+      cat: "feeding",
+      variants: [ { id: "one", label: "Porcelain bowl", price: 15, compare: 0,
+                    sku: "CJJJJTCF09089-Porcelain bowl", landed: 13.45 } ]
+    },
+    "melamine-bowl": {
+      name: "Everyday Bowl",
+      art: "melamine-bowl",
+      cat: "feeding",
+      variants: [ { id: "one", label: "Black", price: 11.5, compare: 0,
+                    sku: "CJJJCWMY01573-Black", landed: 10.07 } ]
+    },
+    "collar-lead": {
+      name: "Mesh Walk Set",
+      art: "collar-lead",
+      cat: "walk",
+      variants: [ { id: "one", label: "Blue · L (bust 35–50 cm)", price: 9, compare: 0,
+                    sku: "CJJJCWGY01769-Blue-Large", landed: 7.91 } ]
+    },
+    "long-line": {
+      name: "Long Line",
+      art: "long-line",
+      cat: "walk",
+      variants: [ { id: "one", label: "Blue · 4.5 m × 1.2 cm", price: 15, compare: 0,
+                    sku: "CJGX108884301AZ", landed: 13.25 } ]
+    },
+    "stepin-harness": {
+      name: "Step-In Harness",
+      art: "stepin-harness",
+      cat: "walk",
+      variants: [ { id: "one", label: "Black · 2XL", price: 12.5, compare: 0,
+                    sku: "CJJT113861318RI", landed: 11.23 } ]
+    },
+    "saddle-harness": {
+      name: "Saddle Harness",
+      art: "saddle-harness",
+      cat: "walk",
+      variants: [ { id: "one", label: "Black · L", price: 14.5, compare: 0,
+                    sku: "CJJJCWGX00374-Black-L", landed: 12.79 } ]
+    },
+    "two-tone-lead": {
+      name: "Two-Tone Lead",
+      art: "two-tone-lead",
+      cat: "walk",
+      variants: [ { id: "one", label: "Yellow and grey · L", price: 9.75, compare: 0,
+                    sku: "CJJJCWGY01401-Yellow and grey-L", landed: 8.73 } ]
+    },
+    "steel-comb": {
+      name: "Two-Way Comb",
+      art: "steel-comb",
+      cat: "groom",
+      variants: [ { id: "one", label: "Gold · 16.5 cm", price: 7.5, compare: 0,
+                    sku: "CJJJCWGY03008-Gold", landed: 6.35 } ]
+    },
+    "dry-towel": {
+      name: "Dry Towel",
+      art: "dry-towel",
+      cat: "groom",
+      variants: [ { id: "one", label: "1 pc", price: 10, compare: 0,
+                    sku: "CJJT235166501AZ", landed: 8.71 } ]
+    },
+    "vinyl-ball": {
+      name: "Vinyl Training Ball",
+      art: "vinyl-ball",
+      cat: "play",
+      variants: [ { id: "one", label: "Green · 10 cm", price: 19.5, compare: 0,
+                    sku: "CJJJCWGY02282-Big ball green", landed: 17.54 } ]
+    },
+    "knot-bone": {
+      name: "Rope Bone",
+      art: "knot-bone",
+      cat: "play",
+      variants: [ { id: "one", label: "Blue · 15 cm", price: 7.25, compare: 0,
+                    sku: "CJJJCWGY01940-Blue", landed: 6.27 } ]
+    },
+    "cat-toy-set": {
+      name: "Kitten Kit",
+      art: "cat-toy-set",
+      cat: "play",
+      variants: [ { id: "one", label: "Style A · 16 pcs", price: 9.75, compare: 0,
+                    sku: "CJYZ102700201AZ", landed: 8.43 } ]
+    },
+    "bell-ball": {
+      name: "Hollow Bell",
+      art: "bell-ball",
+      cat: "play",
+      variants: [ { id: "one", label: "Small", price: 8.75, compare: 0,
+                    sku: "CJGY120853201AZ", landed: 7.67 } ]
+    },
+    "balance-toy": {
+      name: "Balance Bar",
+      art: "balance-toy",
+      cat: "play",
+      variants: [ { id: "one", label: "Balance car · black", price: 10.5, compare: 0,
+                    sku: "CJJJCWMY01481-Balance car black", landed: 9.15 } ]
+    },
+    "reflect-collar": {
+      name: "Reflective Collar",
+      art: "reflect-collar",
+      cat: "walk",
+      variants: [ { id: "one", label: "Black · L", price: 8.75, compare: 0,
+                    sku: "CJPC355693407GT", landed: 7.50 } ]
+    },
+    "travel-bowl": {
+      name: "Trail Bowl",
+      art: "travel-bowl",
+      cat: "feeding",
+      variants: [ { id: "one", label: "Green · L (19 cm)", price: 11, compare: 0,
+                    sku: "CJJT116602701AZ", landed: 9.60 } ]
+    },
+    "knit-dog-toy": {
+      name: "Knit Pup",
+      art: "knit-dog-toy",
+      cat: "play",
+      variants: [ { id: "one", label: "Grey · 20 cm", price: 8, compare: 0,
+                    sku: "CJJJCWGY00118-default", landed: 7.00 } ]
+    },
+    "paw-cup": {
+      name: "Paw Wash Cup",
+      art: "paw-cup",
+      cat: "groom",
+      variants: [ { id: "one", label: "Blue · L (9 × 11 cm)", price: 13, compare: 0,
+                    sku: "CJSP370510904DW", landed: 11.71 } ]
+    },
     filters: {
       name: "Fountain Filter Refill",
       art: "filters",
@@ -1456,7 +2500,7 @@
 
   var FREE_SHIP = 50;
   var SHIP_FEE = 4.95;
-  var STORE_KEY = "hearthpaws-cart-v3";
+  var STORE_KEY = "hearthpaws-cart-v4";
   var COUNTRY_KEY = "hearthpaws-country";
   var SHIPS_TO = { US: "United States", CA: "Canada", GB: "United Kingdom", JP: "Japan", KR: "South Korea", SG: "Singapore" };
   /* products we cannot send to a country (CJ freight there is too slow or too dear) */
@@ -1577,6 +2621,36 @@
     carrier: '<img src="assets/carrier.jpg" alt="">',
     bottle: '<img src="assets/travel-bottle.jpg" alt="">',
     plush: '<img src="assets/plush-trio.jpg" alt="">',
+    "round-bed": '<img src="assets/round-bed.jpg" alt="">',
+    "tri-turntable": '<img src="assets/tri-turntable.jpg" alt="">',
+    "laser-bear": '<img src="assets/laser-bear.jpg" alt="">',
+    "fairy-teaser": '<img src="assets/fairy-teaser.jpg" alt="">',
+    "cat-tunnel": '<img src="assets/cat-tunnel.jpg" alt="">',
+    ladybug: '<img src="assets/ladybug.jpg" alt="">',
+    "feeder-ball": '<img src="assets/feeder-ball.jpg" alt="">',
+    "peanut-toy": '<img src="assets/peanut-toy.jpg" alt="">',
+    "frog-plush": '<img src="assets/frog-plush.jpg" alt="">',
+    "croc-plush": '<img src="assets/croc-plush.jpg" alt="">',
+    "knot-rope": '<img src="assets/knot-rope.jpg" alt="">',
+    "fold-bowl": '<img src="assets/fold-bowl.jpg" alt="">',
+    "crate-bowl": '<img src="assets/crate-bowl.jpg" alt="">',
+    "melamine-bowl": '<img src="assets/melamine-bowl.jpg" alt="">',
+    "collar-lead": '<img src="assets/collar-lead.jpg" alt="">',
+    "long-line": '<img src="assets/long-line.jpg" alt="">',
+    "stepin-harness": '<img src="assets/stepin-harness.jpg" alt="">',
+    "saddle-harness": '<img src="assets/saddle-harness.jpg" alt="">',
+    "two-tone-lead": '<img src="assets/two-tone-lead.jpg" alt="">',
+    "steel-comb": '<img src="assets/steel-comb.jpg" alt="">',
+    "dry-towel": '<img src="assets/dry-towel.jpg" alt="">',
+    "vinyl-ball": '<img src="assets/vinyl-ball.jpg" alt="">',
+    "knot-bone": '<img src="assets/knot-bone.jpg" alt="">',
+    "cat-toy-set": '<img src="assets/cat-toy-set.jpg" alt="">',
+    "bell-ball": '<img src="assets/bell-ball.jpg" alt="">',
+    "balance-toy": '<img src="assets/balance-toy.jpg" alt="">',
+    "reflect-collar": '<img src="assets/reflect-collar.jpg" alt="">',
+    "travel-bowl": '<img src="assets/travel-bowl.jpg" alt="">',
+    "knit-dog-toy": '<img src="assets/knit-dog-toy.jpg" alt="">',
+    "paw-cup": '<img src="assets/paw-cup.jpg" alt="">',
     filters: '<svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" fill="#F1EEE5"/><g fill="none" stroke="#6E8570" stroke-width="3"><ellipse cx="50" cy="36" rx="22" ry="8"/><ellipse cx="50" cy="50" rx="22" ry="8"/><ellipse cx="50" cy="64" rx="22" ry="8"/></g></svg>'
   };
 
@@ -1974,6 +3048,37 @@
   } else {
     reveals.forEach(function (el) { el.classList.add("in"); });
   }
+
+  /* ---------- shop filters ---------- */
+  (function () {
+    var bar = $("#shopFilters");
+    if (!bar) return;
+    var chips = $$(".chip", bar);
+    var countEl = $("#shopCount");
+    var cards = $$("#productGrid .card");
+
+    function apply(cat) {
+      var shown = 0;
+      cards.forEach(function (card) {
+        var match = cat === "all" || card.getAttribute("data-cat") === cat;
+        card.hidden = !match;
+        if (match) {
+          shown += 1;
+          card.classList.add("in");
+        }
+      });
+      chips.forEach(function (chip) {
+        chip.setAttribute("aria-pressed", chip.getAttribute("data-cat") === cat ? "true" : "false");
+      });
+      if (countEl) countEl.textContent = shown + (shown === 1 ? " piece" : " pieces");
+    }
+
+    bar.addEventListener("click", function (e) {
+      var chip = e.target.closest ? e.target.closest(".chip") : null;
+      if (!chip) return;
+      apply(chip.getAttribute("data-cat"));
+    });
+  })();
 
   /* ---------- boot ---------- */
   drawer.inert = true;
