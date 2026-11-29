@@ -229,8 +229,6 @@
   .card-sub{font-size:.82rem;color:var(--muted);margin-top:.2rem}
   .price-row{display:flex;align-items:baseline;gap:.55rem;flex-wrap:wrap;margin-top:.1rem}
   .price{font-family:var(--serif);font-size:1.42rem;font-weight:500;letter-spacing:-.01em}
-  .compare{font-size:.82rem;color:var(--muted);text-decoration:line-through}
-  .save{font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--clay-2);background:rgba(193,112,63,.1);padding:.16rem .45rem;border-radius:6px}
   .card p.desc{font-size:.86rem;color:var(--ink-soft);line-height:1.55}
   .ship-note{display:flex;align-items:flex-start;gap:.35rem;font-size:.72rem;line-height:1.45;color:var(--clay-2);font-weight:600}
   .ship-note svg{width:12px;height:12px;flex:none;margin-top:.18rem}
@@ -701,8 +699,6 @@
             </div>
             <div class="price-row">
               <span class="price" data-price>From $28</span>
-              <span class="compare" data-compare>$49</span>
-              <span class="save" data-save>Save $21</span>
             </div>
             <p class="desc">A deep, rounded cave in long-pile crystal velvet with a plush PP-cotton cushion inside. The raised rim gives a cat or small dog something to tuck a chin over — warm, dark, and off the cold floor.</p>
             <p class="ship-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.2 12h17.6M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18"/></svg><span>Ships to US, CA, UK, JP &amp; SG · Not available in South Korea.</span></p>
@@ -736,8 +732,6 @@
             </div>
             <div class="price-row">
               <span class="price" data-price>$14</span>
-              <span class="compare" data-compare>$24</span>
-              <span class="save" data-save>Save $10</span>
             </div>
             <p class="desc">A 30 ml tank sprays a fine mist ahead of the needles, so loose fur and dander lift instead of flying. Three mist levels, a UVC light on a long press, and a head that clicks out for cleaning.</p>
             <div class="variant">
@@ -770,8 +764,6 @@
             </div>
             <div class="price-row">
               <span class="price" data-price>$34</span>
-              <span class="compare" data-compare>$49</span>
-              <span class="save" data-save>Save $15</span>
             </div>
             <p class="desc">A 2 L tank you can see through, a 304 stainless top, and an ultra-quiet pump. The motion-sense model only stirs the water when your pet steps up. Comes with a filter element and two cotton pads.</p>
             <div class="variant">
@@ -804,8 +796,6 @@
             </div>
             <div class="price-row">
               <span class="price" data-price>$7</span>
-              <span class="compare" data-compare>$15</span>
-              <span class="save" data-save>Save $8</span>
             </div>
             <p class="desc">A 68 g PC-and-silicone ball that rolls and swings its soft tail, so the chase carries on after you sit down. Three modes — fast, slow, and a touch-wake mode that sets it off when a paw lands — with an optional bird chirp you can switch off. It rests after five minutes and wakes again every two hours, and it runs on hard floors and low-pile rugs rather than thick carpet.</p>
             <p class="ship-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.8h.01M11.2 11.2H12v5"/></svg><span>Street addresses only — no PO Boxes, in any of the six countries we ship to.</span></p>
@@ -1024,7 +1014,7 @@
         <article class="card reveal" data-product="carrier" data-cat="travel">
           <div class="card-media">
             <span class="badge">New</span>
-            <img src="assets/carrier.jpg" width="760" height="760" loading="lazy" alt="A grey Oxford-cloth cat carrier with mesh panels and webbing handles, shown with a cat looking out">
+            <img src="assets/carrier.jpg" width="760" height="760" loading="lazy" alt="A blue Oxford-cloth carry-out cat bag with see-through mesh panels on three sides and navy webbing handles">
           </div>
           <div class="card-body">
             <div>
@@ -2188,9 +2178,9 @@
       name: "The Haven Bed",
       art: "bed",
       variants: [
-        { id: "m", label: "Medium \u00b7 20 in (50 cm)",  price: 28,  compare: 49,
+        { id: "m", label: "Medium \u00b7 20 in (50 cm)",  price: 28,
           sku: "CJJJCWMY01390-Grey50cm",  landed: 25.21 },
-        { id: "l", label: "Large \u00b7 26 in (65 cm)",   price: 35, compare: 59,
+        { id: "l", label: "Large \u00b7 26 in (65 cm)",   price: 35,
           sku: "CJJJCWMY01390-Grey 65cm", landed: 30.94 }
       ]
     },
@@ -2198,9 +2188,9 @@
       name: "SteamGroom 3-in-1",
       art: "groom",
       variants: [
-        { id: "white", label: "Ceramic white", price: 14, compare: 24,
+        { id: "white", label: "Ceramic white", price: 14,
           sku: "CJYD207827101AZ", landed: 12.44 },
-        { id: "pink",  label: "Blush pink",    price: 13, compare: 24,
+        { id: "pink",  label: "Blush pink",    price: 13,
           sku: "CJYD207827102BY", landed: 11.11 }
       ]
     },
@@ -2208,292 +2198,292 @@
       name: "Stillwater Fountain",
       art: "fountain",
       variants: [
-        { id: "std", label: "Circulation \u00b7 2 L",  price: 34, compare: 49,
+        { id: "std", label: "Circulation \u00b7 2 L",  price: 34,
           sku: "CJMY174605320TG", landed: 30.28 },
-        { id: "sen", label: "Motion-sense \u00b7 2 L", price: 39, compare: 54,
+        { id: "sen", label: "Motion-sense \u00b7 2 L", price: 39,
           sku: "CJMY174605325YB", landed: 34.78 }
       ]
     },
     pulse: {
       name: "The Pulse Tail",
       art: "pulse",
-      variants: [ { id: "red", label: "Magic Tail \u00b7 red", price: 7, compare: 15,
+      variants: [ { id: "red", label: "Magic Tail \u00b7 red", price: 7,
                     sku: "CJMY212708201AZ", landed: 6.11 } ]
     },
     harness: {
       name: "Trailhead Harness & Lead",
       art: "harness",
-      variants: [ { id: "l", label: "L \u00b7 blue & mustard", price: 10.50, compare: 0,
+      variants: [ { id: "l", label: "L \u00b7 blue & mustard", price: 10.50,
                     sku: "CJSB217533304DW", landed: 9.23 } ]
     },
     slowfeeder: {
       name: "Stillwater Maze Bowl",
       art: "slowfeeder",
-      variants: [ { id: "green", label: "Green \u00b7 17 cm", price: 11.50, compare: 0,
+      variants: [ { id: "green", label: "Green \u00b7 17 cm", price: 11.50,
                     sku: "CJGY174846501AZ", landed: 10.09 } ]
     },
     lickmat: {
       name: "Fish Lick Mat",
       art: "lickmat",
-      variants: [ { id: "teal", label: "Teal \u00b7 fish", price: 12.50, compare: 0,
+      variants: [ { id: "teal", label: "Teal \u00b7 fish", price: 12.50,
                     sku: "CJGY189089701AZ", landed: 10.98 } ]
     },
     tumbler: {
       name: "Tumble Treat",
       art: "tumbler",
-      variants: [ { id: "l", label: "Large \u00b7 200 g", price: 11, compare: 0,
+      variants: [ { id: "l", label: "Large \u00b7 200 g", price: 11,
                     sku: "CJYD196344901AZ", landed: 9.56 } ]
     },
     teaser: {
       name: "Lure Pod",
       art: "teaser",
-      variants: [ { id: "pink", label: "Cherry blossom pink", price: 12, compare: 0,
+      variants: [ { id: "pink", label: "Cherry blossom pink", price: 12,
                     sku: "CJYD235480702BY", landed: 10.62 } ]
     },
     scratch: {
       name: "Sisal Scratch Mat",
       art: "scratch",
-      variants: [ { id: "l", label: "L \u00b7 natural sisal", price: 26, compare: 0,
+      variants: [ { id: "l", label: "L \u00b7 natural sisal", price: 26,
                     sku: "CJMY107357801AZ", landed: 22.86 } ]
     },
     litter: {
       name: "Litter Trap Mat",
       art: "litter",
-      variants: [ { id: "grey", label: "Grey \u00b7 46 \u00d7 60 cm", price: 15.50, compare: 0,
+      variants: [ { id: "grey", label: "Grey \u00b7 46 \u00d7 60 cm", price: 15.50,
                     sku: "CJJCWMY00030-46x60cm-Foldable gray", landed: 13.61 } ]
     },
     carrier: {
       name: "Carry-Out Cat Bag",
       art: "carrier",
-      variants: [ { id: "l", label: "L \u00b7 44 \u00d7 17 \u00d7 29 cm \u00b7 blue", price: 20, compare: 0,
+      variants: [ { id: "l", label: "L \u00b7 44 \u00d7 17 \u00d7 29 cm \u00b7 blue", price: 20,
                     sku: "CJMY112580406FU", landed: 17.79 } ]
     },
     bottle: {
       name: "TrailSip Bottle",
       art: "bottle",
-      variants: [ { id: "blue", label: "Blue-grey \u00b7 800 ml", price: 16.50, compare: 0,
+      variants: [ { id: "blue", label: "Blue-grey \u00b7 800 ml", price: 16.50,
                     sku: "CJJT171012401AZ", landed: 14.51 } ]
     },
     plush: {
       name: "Knit Trio",
       art: "plush",
-      variants: [ { id: "set", label: "Set of three", price: 12, compare: 0,
+      variants: [ { id: "set", label: "Set of three", price: 12,
                     sku: "CJWJWJMR00974-Set", landed: 10.83 } ]
     },
     "round-bed": {
       name: "The Cloud Nest",
       art: "round-bed",
       cat: "rest",
-      variants: [ { id: "one", label: "Apricot · 60 cm", price: 32, compare: 0,
+      variants: [ { id: "one", label: "Apricot · 60 cm", price: 32,
                     sku: "CJYD321660502BY", landed: 28.73 } ]
     },
     "tri-turntable": {
       name: "Triangle Turntable",
       art: "tri-turntable",
       cat: "play",
-      variants: [ { id: "one", label: "Grey · 24 × 24 cm", price: 22, compare: 0,
+      variants: [ { id: "one", label: "Grey · 24 × 24 cm", price: 22,
                     sku: "CJMY115147002BY", landed: 20.13 } ]
     },
     "laser-bear": {
       name: "Lumi Bear",
       art: "laser-bear",
       cat: "play",
-      variants: [ { id: "one", label: "White · 7 × 7 × 18.5 cm", price: 19, compare: 0,
+      variants: [ { id: "one", label: "White · 7 × 7 × 18.5 cm", price: 19,
                     sku: "CJMY100604201AZ", landed: 16.88 } ]
     },
     "fairy-teaser": {
       name: "Fairy Teaser",
       art: "fairy-teaser",
       cat: "play",
-      variants: [ { id: "one", label: "Blue · 48 cm", price: 7.5, compare: 0,
+      variants: [ { id: "one", label: "Blue · 48 cm", price: 7.5,
                     sku: "CJMY162277804DW", landed: 6.33 } ]
     },
     "cat-tunnel": {
       name: "Zip Tunnel",
       art: "cat-tunnel",
       cat: "play",
-      variants: [ { id: "one", label: "Blue · 50 × 25 cm", price: 13.5, compare: 0,
+      variants: [ { id: "one", label: "Blue · 50 × 25 cm", price: 13.5,
                     sku: "CJGY108996001AZ", landed: 12.17 } ]
     },
     ladybug: {
       name: "Wander Bug",
       art: "ladybug",
       cat: "play",
-      variants: [ { id: "one", label: "Green · 4.5 cm", price: 7, compare: 0,
+      variants: [ { id: "one", label: "Green · 4.5 cm", price: 7,
                     sku: "CJYZ108100714NM", landed: 5.84 } ]
     },
     "feeder-ball": {
       name: "Treat Roller",
       art: "feeder-ball",
       cat: "play",
-      variants: [ { id: "one", label: "Red · one size", price: 8, compare: 0,
+      variants: [ { id: "one", label: "Red · one size", price: 8,
                     sku: "CJGY108275101AZ", landed: 7.02 } ]
     },
     "peanut-toy": {
       name: "Peanut Squeak",
       art: "peanut-toy",
       cat: "play",
-      variants: [ { id: "one", label: "As shown · 14 × 8 cm", price: 9.5, compare: 0,
+      variants: [ { id: "one", label: "As shown · 14 × 8 cm", price: 9.5,
                     sku: "CJGY122999101AZ", landed: 8.21 } ]
     },
     "frog-plush": {
       name: "Frog Friend",
       art: "frog-plush",
       cat: "play",
-      variants: [ { id: "one", label: "Green frog", price: 10, compare: 0,
+      variants: [ { id: "one", label: "Green frog", price: 10,
                     sku: "CJYD247730302BY", landed: 8.80 } ]
     },
     "croc-plush": {
       name: "Croc Squeak",
       art: "croc-plush",
       cat: "play",
-      variants: [ { id: "one", label: "Random colourway · 34 cm", price: 10.5, compare: 0,
+      variants: [ { id: "one", label: "Random colourway · 34 cm", price: 10.5,
                     sku: "CJWJWJYZ01974-Random", landed: 9.27 } ]
     },
     "knot-rope": {
       name: "Cotton String Toy",
       art: "knot-rope",
       cat: "play",
-      variants: [ { id: "one", label: "1 pc", price: 9, compare: 0,
+      variants: [ { id: "one", label: "1 pc", price: 9,
                     sku: "CJCT262936401AZ", landed: 7.93 } ]
     },
     "fold-bowl": {
       name: "Fold & Go Bowl",
       art: "fold-bowl",
       cat: "feeding",
-      variants: [ { id: "one", label: "Mint green · 39 × 23.5 cm open", price: 13, compare: 0,
+      variants: [ { id: "one", label: "Mint green · 39 × 23.5 cm open", price: 13,
                     sku: "CJJJCWGY01325-Green", landed: 11.36 } ]
     },
     "crate-bowl": {
       name: "Crate Bowl",
       art: "crate-bowl",
       cat: "feeding",
-      variants: [ { id: "one", label: "Porcelain bowl", price: 15, compare: 0,
+      variants: [ { id: "one", label: "Porcelain bowl", price: 15,
                     sku: "CJJJJTCF09089-Porcelain bowl", landed: 13.45 } ]
     },
     "melamine-bowl": {
       name: "Everyday Bowl",
       art: "melamine-bowl",
       cat: "feeding",
-      variants: [ { id: "one", label: "Black", price: 11.5, compare: 0,
+      variants: [ { id: "one", label: "Black", price: 11.5,
                     sku: "CJJJCWMY01573-Black", landed: 10.07 } ]
     },
     "collar-lead": {
       name: "Mesh Walk Set",
       art: "collar-lead",
       cat: "walk",
-      variants: [ { id: "one", label: "Blue · L (bust 35–50 cm)", price: 9, compare: 0,
+      variants: [ { id: "one", label: "Blue · L (bust 35–50 cm)", price: 9,
                     sku: "CJJJCWGY01769-Blue-Large", landed: 7.91 } ]
     },
     "long-line": {
       name: "Long Line",
       art: "long-line",
       cat: "walk",
-      variants: [ { id: "one", label: "Blue · 4.5 m × 1.2 cm", price: 15, compare: 0,
+      variants: [ { id: "one", label: "Blue · 4.5 m × 1.2 cm", price: 15,
                     sku: "CJGX108884301AZ", landed: 13.25 } ]
     },
     "stepin-harness": {
       name: "Step-In Harness",
       art: "stepin-harness",
       cat: "walk",
-      variants: [ { id: "one", label: "Black · 2XL", price: 12.5, compare: 0,
+      variants: [ { id: "one", label: "Black · 2XL", price: 12.5,
                     sku: "CJJT113861318RI", landed: 11.23 } ]
     },
     "saddle-harness": {
       name: "Saddle Harness",
       art: "saddle-harness",
       cat: "walk",
-      variants: [ { id: "one", label: "Black · L", price: 14.5, compare: 0,
+      variants: [ { id: "one", label: "Black · L", price: 14.5,
                     sku: "CJJJCWGX00374-Black-L", landed: 12.79 } ]
     },
     "two-tone-lead": {
       name: "Two-Tone Lead",
       art: "two-tone-lead",
       cat: "walk",
-      variants: [ { id: "one", label: "Yellow and grey · L", price: 9.75, compare: 0,
+      variants: [ { id: "one", label: "Yellow and grey · L", price: 9.75,
                     sku: "CJJJCWGY01401-Yellow and grey-L", landed: 8.73 } ]
     },
     "steel-comb": {
       name: "Two-Way Comb",
       art: "steel-comb",
       cat: "groom",
-      variants: [ { id: "one", label: "Gold · 16.5 cm", price: 7.5, compare: 0,
+      variants: [ { id: "one", label: "Gold · 16.5 cm", price: 7.5,
                     sku: "CJJJCWGY03008-Gold", landed: 6.35 } ]
     },
     "dry-towel": {
       name: "Dry Towel",
       art: "dry-towel",
       cat: "groom",
-      variants: [ { id: "one", label: "1 pc", price: 10, compare: 0,
+      variants: [ { id: "one", label: "1 pc", price: 10,
                     sku: "CJJT235166501AZ", landed: 8.71 } ]
     },
     "vinyl-ball": {
       name: "Vinyl Training Ball",
       art: "vinyl-ball",
       cat: "play",
-      variants: [ { id: "one", label: "Green · 10 cm", price: 19.5, compare: 0,
+      variants: [ { id: "one", label: "Green · 10 cm", price: 19.5,
                     sku: "CJJJCWGY02282-Big ball green", landed: 17.54 } ]
     },
     "knot-bone": {
       name: "Rope Bone",
       art: "knot-bone",
       cat: "play",
-      variants: [ { id: "one", label: "Blue · 15 cm", price: 7.25, compare: 0,
+      variants: [ { id: "one", label: "Blue · 15 cm", price: 7.25,
                     sku: "CJJJCWGY01940-Blue", landed: 6.27 } ]
     },
     "cat-toy-set": {
       name: "Kitten Kit",
       art: "cat-toy-set",
       cat: "play",
-      variants: [ { id: "one", label: "Style A · 16 pcs", price: 9.75, compare: 0,
+      variants: [ { id: "one", label: "Style A · 16 pcs", price: 9.75,
                     sku: "CJYZ102700201AZ", landed: 8.43 } ]
     },
     "bell-ball": {
       name: "Hollow Bell",
       art: "bell-ball",
       cat: "play",
-      variants: [ { id: "one", label: "Small", price: 8.75, compare: 0,
+      variants: [ { id: "one", label: "Small", price: 8.75,
                     sku: "CJGY120853201AZ", landed: 7.67 } ]
     },
     "balance-toy": {
       name: "Balance Bar",
       art: "balance-toy",
       cat: "play",
-      variants: [ { id: "one", label: "Balance car · black", price: 10.5, compare: 0,
+      variants: [ { id: "one", label: "Balance car · black", price: 10.5,
                     sku: "CJJJCWMY01481-Balance car black", landed: 9.15 } ]
     },
     "reflect-collar": {
       name: "Reflective Collar",
       art: "reflect-collar",
       cat: "walk",
-      variants: [ { id: "one", label: "Black · L", price: 8.75, compare: 0,
+      variants: [ { id: "one", label: "Black · L", price: 8.75,
                     sku: "CJPC355693407GT", landed: 7.50 } ]
     },
     "travel-bowl": {
       name: "Trail Bowl",
       art: "travel-bowl",
       cat: "feeding",
-      variants: [ { id: "one", label: "Green · L (19 cm)", price: 11, compare: 0,
+      variants: [ { id: "one", label: "Green · L (19 cm)", price: 11,
                     sku: "CJJT116602701AZ", landed: 9.60 } ]
     },
     "knit-dog-toy": {
       name: "Knit Pup",
       art: "knit-dog-toy",
       cat: "play",
-      variants: [ { id: "one", label: "Grey · 20 cm", price: 8, compare: 0,
+      variants: [ { id: "one", label: "Grey · 20 cm", price: 8,
                     sku: "CJJJCWGY00118-default", landed: 7.00 } ]
     },
     "paw-cup": {
       name: "Paw Wash Cup",
       art: "paw-cup",
       cat: "groom",
-      variants: [ { id: "one", label: "Blue · L (9 × 11 cm)", price: 13, compare: 0,
+      variants: [ { id: "one", label: "Blue · L (9 × 11 cm)", price: 13,
                     sku: "CJSP370510904DW", landed: 11.71 } ]
     },
     filters: {
       name: "Fountain Filter Refill",
       art: "filters",
-      variants: [ { id: "std", label: "Cotton filter set", price: 10, compare: 0,
+      variants: [ { id: "std", label: "Cotton filter set", price: 10,
                     sku: "CJMY174605312LO", landed: 8.75 } ]
     }
   };
@@ -2800,18 +2790,7 @@
       var v = variantOf(pid, select.value);
       if (!card || !v) return;
       var priceEl = $("[data-price]", card);
-      var compareEl = $("[data-compare]", card);
-      var saveEl = $("[data-save]", card);
       if (priceEl) priceEl.textContent = money(v.price).replace(".00", "");
-      if (compareEl) compareEl.textContent = v.compare ? money(v.compare).replace(".00", "") : "";
-      if (saveEl) {
-        if (v.compare) {
-          saveEl.textContent = "Save " + money(v.compare - v.price).replace(".00", "");
-          saveEl.style.display = "";
-        } else {
-          saveEl.style.display = "none";
-        }
-      }
     });
   });
 
