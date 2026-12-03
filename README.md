@@ -25,14 +25,16 @@ Open `index.html` in any browser — no build step, no CDN, no third-party scrip
 **Every purchasable item is a CJdropshipping product.** Orders can be fulfilled end-to-end from a
 single CJ account (`CJ6093490`, `chaeminleeandrew@gmail.com`) with no second supplier.
 
-**2026-11-29 — thirty more lines added at the same rule.** Every new SKU below was measured on its CJ
-product page on **2026-11-29** (ship-to United States, cheapest available method, "Total" line), and every
-retail price lands between 4% and 9.5% net. They are grouped in the store by the new filter chips:
-Beds & rest, Toys & play, Feeding & water, Walk & wear, Grooming, Litter & scratch, Travel.
+**2026-12-03 — the whole range re-priced to a 15–20% net margin (user instruction).** Every retail price
+in the table below was raised so the net margin lands inside 15.0–20.0%; the actual spread is **15.6% to
+19.4%**. Nothing else changed — same 44 products / 48 SKUs, same landed costs, same shipping, returns and
+checkout rules. The thirty lines added on 2026-11-29 were originally priced at the old ≤10% ceiling and
+are included in this raise.
 
-**Pricing rule in force (2026-11-27, user instruction): net margin must be under 10% on every variant.**
-Net = retail × 0.971 − 0.30 (PayPal 2.9% + $0.30) − landed cost. Nothing may sell at a loss, so each
-retail price is the whole- or half-dollar step that lands between roughly 4% and 9%.
+**Pricing rule in force (2026-12-03, user instruction): net margin must be 15–20% on every variant.**
+Net = retail × 0.971 − 0.30 (PayPal 2.9% + $0.30) − landed cost, and Net ÷ retail must fall between 0.150
+and 0.200. Each price is the whole- or half-dollar step that lands inside that band (quarter steps only
+where no half-dollar step fit: Wander Bug $7.75, Rope Bone $8.25). Nothing may sell at a loss.
 
 Landed cost = CJ item price **+ CJ shipping to a US address**, read from the live product page
 ("Total: $…", ship-to US, cheapest available method) on **2026-11-27** for every line below — the
@@ -41,62 +43,64 @@ whole table was re-measured that day, and several landed costs had moved since t
 
 | # | Product (store name) | CJ SKU | CJ item | CJ ship to US | Landed | Retail | Net after fees | Net margin |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **The Haven Bed** — Medium 20 in (50 cm) | `CJJJCWMY01390-Grey50cm` | $5.61 | $19.60 | **$25.21** | $28 | $1.68 | 6.0% |
-| 1 | **The Haven Bed** — Large 26 in (65 cm) | `CJJJCWMY01390-Grey 65cm` | $6.08 | $24.86 | **$30.94** | $35 | $2.75 | 7.8% |
-| 2 | **SteamGroom 3-in-1** — Ceramic white | `CJYD207827101AZ` | $3.86 | $8.58 | **$12.44** | $14 | $0.85 | 6.1% |
-| 2 | **SteamGroom 3-in-1** — Blush pink | `CJYD207827102BY` | $3.86 | $7.25 | **$11.11** | $13 | $1.21 | 9.3% |
-| 3 | **Stillwater Fountain** — Circulation 2 L | `CJMY174605320TG` | $13.16 | $17.12 | **$30.28** | $34 | $2.43 | 7.2% |
-| 3 | **Stillwater Fountain** — Motion-sense 2 L | `CJMY174605325YB` | $16.92 | $17.86 | **$34.78** | $39 | $2.79 | 7.2% |
-| 4 | **The Pulse Tail** — Magic Tail red | `CJMY212708201AZ` | $0.95 | $5.16 | **$6.11** | $7 | $0.39 | 5.5% |
-| 5 | **Trailhead Harness & Lead** — L, blue/mustard | `CJSB217533304DW` | $2.13 | $7.10 | **$9.23** | $10.50 | $0.67 | 6.3% |
-| 6 | **Stillwater Maze Bowl** — slow feeder, green | `CJGY174846501AZ` | $1.29 | $8.80 | **$10.09** | $11.50 | $0.78 | 6.8% |
-| 7 | **Fish Lick Mat** — teal silicone | `CJGY189089701AZ` | $7.98 | ≈$3.00 | **$10.98** | $12.50 | $0.86 | 6.9% |
-| 8 | **Tumble Treat** — treat tumbler, 200 g | `CJYD196344901AZ` | $2.39 | $7.17 | **$9.56** | $11 | $0.82 | 7.5% |
-| 9 | **Lure Pod** — feather teaser, pink | `CJYD235480702BY` | $3.25 | $7.37 | **$10.62** | $12 | $0.73 | 6.1% |
-| 10 | **Sisal Scratch Mat** — L, natural | `CJMY107357801AZ` | $8.05 | $14.81 | **$22.86** | $26 | $2.09 | 8.0% |
-| 11 | **Litter Trap Mat** — grey, 46 × 60 cm | `CJJCWMY00030-46x60cm-Foldable gray` | $4.68 | $8.93 | **$13.61** | $15.50 | $1.14 | 7.4% |
-| 12 | **Carry-Out Cat Bag** — L, blue | `CJMY112580406FU` | $6.30 | $11.49 | **$17.79** | $20 | $1.33 | 6.7% |
-| 13 | **TrailSip Bottle** — 800 ml, blue-grey | `CJJT171012401AZ` | $3.99 | $10.52 | **$14.51** | $16.50 | $1.21 | 7.3% |
-| 14 | **Knit Trio** — plush set of three | `CJWJWJMR00974-Set` | $3.37 | $7.46 | **$10.83** | $12 | $0.52 | 4.4% |
-| + | **Fountain Filter Refill** (cotton set) | `CJMY174605312LO` | $2.94 | $5.81 | **$8.75** | $10 | $0.66 | 6.6% |
+| 1 | **The Haven Bed** — Medium 20 in (50 cm) | `CJJJCWMY01390-Grey50cm` | $5.61 | $19.60 | **$25.21** | $32 | $5.56 | 17.4% |
+| 1 | **The Haven Bed** — Large 26 in (65 cm) | `CJJJCWMY01390-Grey 65cm` | $6.08 | $24.86 | **$30.94** | $39 | $6.63 | 17.0% |
+| 2 | **SteamGroom 3-in-1** — Ceramic white | `CJYD207827101AZ` | $3.86 | $8.58 | **$12.44** | $16 | $2.80 | 17.5% |
+| 2 | **SteamGroom 3-in-1** — Blush pink | `CJYD207827102BY` | $3.86 | $7.25 | **$11.11** | $14 | $2.18 | 15.6% |
+| 3 | **Stillwater Fountain** — Circulation 2 L | `CJMY174605320TG` | $13.16 | $17.12 | **$30.28** | $38 | $6.32 | 16.6% |
+| 3 | **Stillwater Fountain** — Motion-sense 2 L | `CJMY174605325YB` | $16.92 | $17.86 | **$34.78** | $44 | $7.64 | 17.4% |
+| 4 | **The Pulse Tail** — Magic Tail red | `CJMY212708201AZ` | $0.95 | $5.16 | **$6.11** | $8 | $1.36 | 17.0% |
+| 5 | **Trailhead Harness & Lead** — L, blue/mustard | `CJSB217533304DW` | $2.13 | $7.10 | **$9.23** | $12 | $2.12 | 17.7% |
+| 6 | **Stillwater Maze Bowl** — slow feeder, green | `CJGY174846501AZ` | $1.29 | $8.80 | **$10.09** | $13 | $2.23 | 17.2% |
+| 7 | **Fish Lick Mat** — teal silicone | `CJGY189089701AZ` | $7.98 | ≈$3.00 | **$10.98** | $14 | $2.31 | 16.5% |
+| 8 | **Tumble Treat** — treat tumbler, 200 g | `CJYD196344901AZ` | $2.39 | $7.17 | **$9.56** | $12.50 | $2.28 | 18.2% |
+| 9 | **Lure Pod** — feather teaser, pink | `CJYD235480702BY` | $3.25 | $7.37 | **$10.62** | $14 | $2.67 | 19.1% |
+| 10 | **Sisal Scratch Mat** — L, natural | `CJMY107357801AZ` | $8.05 | $14.81 | **$22.86** | $29 | $5.00 | 17.2% |
+| 11 | **Litter Trap Mat** — grey, 46 × 60 cm | `CJJCWMY00030-46x60cm-Foldable gray` | $4.68 | $8.93 | **$13.61** | $17.50 | $3.08 | 17.6% |
+| 12 | **Carry-Out Cat Bag** — L, blue | `CJMY112580406FU` | $6.30 | $11.49 | **$17.79** | $23 | $4.24 | 18.4% |
+| 13 | **TrailSip Bottle** — 800 ml, blue-grey | `CJJT171012401AZ` | $3.99 | $10.52 | **$14.51** | $19 | $3.64 | 19.2% |
+| 14 | **Knit Trio** — plush set of three | `CJWJWJMR00974-Set` | $3.37 | $7.46 | **$10.83** | $14 | $2.46 | 17.6% |
+| + | **Fountain Filter Refill** (cotton set) | `CJMY174605312LO` | $2.94 | $5.81 | **$8.75** | $11.50 | $2.12 | 18.4% |
 
-| 15 | **The Cloud Nest** — Apricot, 60 cm | `CJYD321660502BY` | $8.33 | $20.40 | **$28.73** | $32 | $2.04 | 6.4% |
-| 16 | **Triangle Turntable** — Grey, 24 cm | `CJMY115147002BY` | $7.09 | $13.04 | **$20.13** | $22 | $0.93 | 4.2% |
-| 17 | **Lumi Bear** — White | `CJMY100604201AZ` | $9.45 | $7.43 | **$16.88** | $19 | $1.27 | 6.7% |
-| 18 | **Fairy Teaser** — Blue, 48 cm | `CJMY162277804DW` | $1.09 | $5.24 | **$6.33** | $7.5 | $0.65 | 8.7% |
-| 19 | **Zip Tunnel** — Blue, 50 x 25 cm | `CJGY108996001AZ` | $1.51 | $10.66 | **$12.17** | $13.5 | $0.64 | 4.7% |
-| 20 | **Wander Bug** — Green | `CJYZ108100714NM` | $0.96 | $4.88 | **$5.84** | $7 | $0.66 | 9.4% |
-| 21 | **Treat Roller** — Red | `CJGY108275101AZ` | $0.70 | $6.32 | **$7.02** | $8 | $0.45 | 5.6% |
-| 22 | **Peanut Squeak** — 14 x 8 cm | `CJGY122999101AZ` | $1.81 | $6.40 | **$8.21** | $9.5 | $0.71 | 7.5% |
-| 23 | **Frog Friend** — Green frog | `CJYD247730302BY` | $1.84 | $6.96 | **$8.80** | $10 | $0.61 | 6.1% |
-| 24 | **Croc Squeak** — Random colourway, 34 cm | `CJWJWJYZ01974-Random` | $2.10 | $7.17 | **$9.27** | $10.5 | $0.63 | 6.0% |
-| 25 | **Cotton String Toy** — 1 pc | `CJCT262936401AZ` | $1.93 | $6.00 | **$7.93** | $9 | $0.51 | 5.7% |
-| 26 | **Fold &amp; Go Bowl** — Mint green | `CJJJCWGY01325-Green` | $2.81 | $8.55 | **$11.36** | $13 | $0.96 | 7.4% |
-| 27 | **Crate Bowl** — Porcelain bowl | `CJJJJTCF09089-Porcelain bowl` | $2.77 | $10.68 | **$13.45** | $15 | $0.81 | 5.4% |
-| 28 | **Everyday Bowl** — Black | `CJJJCWMY01573-Black` | $1.43 | $8.64 | **$10.07** | $11.5 | $0.80 | 6.9% |
-| 29 | **Mesh Walk Set** — Blue, L | `CJJJCWGY01769-Blue-Large` | $1.67 | $6.24 | **$7.91** | $9 | $0.53 | 5.9% |
-| 30 | **Long Line** — Blue, 4.5 m | `CJGX108884301AZ` | $3.37 | $9.88 | **$13.25** | $15 | $1.01 | 6.8% |
-| 31 | **Step-In Harness** — Black 2XL | `CJJT113861318RI` | $1.82 | $9.41 | **$11.23** | $12.5 | $0.61 | 4.9% |
-| 32 | **Saddle Harness** — Black L | `CJJJCWGX00374-Black-L` | $3.03 | $9.76 | **$12.79** | $14.5 | $0.99 | 6.8% |
-| 33 | **Two-Tone Lead** — Yellow &amp; grey L | `CJJJCWGY01401-Yellow and grey-L` | $2.80 | $5.93 | **$8.73** | $9.75 | $0.44 | 4.5% |
-| 34 | **Two-Way Comb** — Gold, 16.5 cm | `CJJJCWGY03008-Gold` | $0.80 | $5.55 | **$6.35** | $7.5 | $0.63 | 8.4% |
-| 35 | **Dry Towel** — 1 pc | `CJJT235166501AZ` | $2.63 | $6.08 | **$8.71** | $10 | $0.70 | 7.0% |
-| 36 | **Vinyl Training Ball** — Green, 10 cm | `CJJJCWGY02282-Big ball green` | $7.35 | $10.19 | **$17.54** | $19.5 | $1.09 | 5.6% |
-| 37 | **Rope Bone** — Blue, 15 cm | `CJJJCWGY01940-Blue` | $0.72 | $5.55 | **$6.27** | $7.25 | $0.47 | 6.5% |
-| 38 | **Kitten Kit** — Style A, 16 pcs | `CJYZ102700201AZ` | $2.19 | $6.24 | **$8.43** | $9.75 | $0.74 | 7.6% |
-| 39 | **Hollow Bell** — Small | `CJGY120853201AZ` | $0.96 | $6.71 | **$7.67** | $8.75 | $0.53 | 6.0% |
-| 40 | **Balance Bar** — Balance car, black | `CJJJCWMY01481-Balance car black` | $1.90 | $7.25 | **$9.15** | $10.5 | $0.75 | 7.1% |
-| 41 | **Reflective Collar** — Black L | `CJPC355693407GT` | $1.50 | $6.00 | **$7.50** | $8.75 | $0.70 | 8.0% |
-| 42 | **Trail Bowl** — Green, L 19 cm | `CJJT116602701AZ` | $0.96 | $8.64 | **$9.60** | $11 | $0.78 | 7.1% |
-| 43 | **Knit Pup** — Grey, 20 cm | `CJJJCWGY00118-default` | $0.84 | $6.16 | **$7.00** | $8 | $0.47 | 5.8% |
-| 44 | **Paw Wash Cup** — Blue, L | `CJSP370510904DW` | $3.38 | $8.33 | **$11.71** | $13 | $0.61 | 4.7% |
-\* PayPal 2.9% + $0.30 per transaction. **Ad spend is not included, and at these margins there is no
-room for it:** every dollar of paid traffic has to come out of the $0.40–$2.80 left on each order.
-With a ≤10% ceiling the store is deliberately priced at roughly landed cost — it can win on organic
-traffic (Instagram, Pinterest, word of mouth) and on bundles, not on paid acquisition.
+| 15 | **The Cloud Nest** — Apricot, 60 cm | `CJYD321660502BY` | $8.33 | $20.40 | **$28.73** | $36 | $5.93 | 16.5% |
+| 16 | **Triangle Turntable** — Grey, 24 cm | `CJMY115147002BY` | $7.09 | $13.04 | **$20.13** | $26 | $4.82 | 18.5% |
+| 17 | **Lumi Bear** — White | `CJMY100604201AZ` | $9.45 | $7.43 | **$16.88** | $22 | $4.18 | 19.0% |
+| 18 | **Fairy Teaser** — Blue, 48 cm | `CJMY162277804DW` | $1.09 | $5.24 | **$6.33** | $8.50 | $1.62 | 19.1% |
+| 19 | **Zip Tunnel** — Blue, 50 x 25 cm | `CJGY108996001AZ` | $1.51 | $10.66 | **$12.17** | $16 | $3.07 | 19.2% |
+| 20 | **Wander Bug** — Green | `CJYZ108100714NM` | $0.96 | $4.88 | **$5.84** | $7.75 | $1.39 | 17.9% |
+| 21 | **Treat Roller** — Red | `CJGY108275101AZ` | $0.70 | $6.32 | **$7.02** | $9 | $1.42 | 15.8% |
+| 22 | **Peanut Squeak** — 14 x 8 cm | `CJGY122999101AZ` | $1.81 | $6.40 | **$8.21** | $10.50 | $1.69 | 16.1% |
+| 23 | **Frog Friend** — Green frog | `CJYD247730302BY` | $1.84 | $6.96 | **$8.80** | $11.50 | $2.07 | 18.0% |
+| 24 | **Croc Squeak** — Random colourway, 34 cm | `CJWJWJYZ01974-Random` | $2.10 | $7.17 | **$9.27** | $12 | $2.08 | 17.3% |
+| 25 | **Cotton String Toy** — 1 pc | `CJCT262936401AZ` | $1.93 | $6.00 | **$7.93** | $10.50 | $1.97 | 18.7% |
+| 26 | **Fold &amp; Go Bowl** — Mint green | `CJJJCWGY01325-Green` | $2.81 | $8.55 | **$11.36** | $15 | $2.90 | 19.4% |
+| 27 | **Crate Bowl** — Porcelain bowl | `CJJJJTCF09089-Porcelain bowl` | $2.77 | $10.68 | **$13.45** | $17 | $2.76 | 16.2% |
+| 28 | **Everyday Bowl** — Black | `CJJJCWMY01573-Black` | $1.43 | $8.64 | **$10.07** | $13 | $2.25 | 17.3% |
+| 29 | **Mesh Walk Set** — Blue, L | `CJJJCWGY01769-Blue-Large` | $1.67 | $6.24 | **$7.91** | $10.50 | $1.99 | 18.9% |
+| 30 | **Long Line** — Blue, 4.5 m | `CJGX108884301AZ` | $3.37 | $9.88 | **$13.25** | $17 | $2.96 | 17.4% |
+| 31 | **Step-In Harness** — Black 2XL | `CJJT113861318RI` | $1.82 | $9.41 | **$11.23** | $14.50 | $2.55 | 17.6% |
+| 32 | **Saddle Harness** — Black L | `CJJJCWGX00374-Black-L` | $3.03 | $9.76 | **$12.79** | $16.50 | $2.93 | 17.8% |
+| 33 | **Two-Tone Lead** — Yellow &amp; grey L | `CJJJCWGY01401-Yellow and grey-L` | $2.80 | $5.93 | **$8.73** | $11.50 | $2.14 | 18.6% |
+| 34 | **Two-Way Comb** — Gold, 16.5 cm | `CJJJCWGY03008-Gold` | $0.80 | $5.55 | **$6.35** | $8.50 | $1.60 | 18.9% |
+| 35 | **Dry Towel** — 1 pc | `CJJT235166501AZ` | $2.63 | $6.08 | **$8.71** | $11.50 | $2.16 | 18.8% |
+| 36 | **Vinyl Training Ball** — Green, 10 cm | `CJJJCWGY02282-Big ball green` | $7.35 | $10.19 | **$17.54** | $22 | $3.52 | 16.0% |
+| 37 | **Rope Bone** — Blue, 15 cm | `CJJJCWGY01940-Blue` | $0.72 | $5.55 | **$6.27** | $8.25 | $1.44 | 17.5% |
+| 38 | **Kitten Kit** — Style A, 16 pcs | `CJYZ102700201AZ` | $2.19 | $6.24 | **$8.43** | $11 | $1.95 | 17.7% |
+| 39 | **Hollow Bell** — Small | `CJGY120853201AZ` | $0.96 | $6.71 | **$7.67** | $10 | $1.74 | 17.4% |
+| 40 | **Balance Bar** — Balance car, black | `CJJJCWMY01481-Balance car black` | $1.90 | $7.25 | **$9.15** | $12 | $2.20 | 18.3% |
+| 41 | **Reflective Collar** — Black L | `CJPC355693407GT` | $1.50 | $6.00 | **$7.50** | $10 | $1.91 | 19.1% |
+| 42 | **Trail Bowl** — Green, L 19 cm | `CJJT116602701AZ` | $0.96 | $8.64 | **$9.60** | $12.50 | $2.24 | 17.9% |
+| 43 | **Knit Pup** — Grey, 20 cm | `CJJJCWGY00118-default` | $0.84 | $6.16 | **$7.00** | $9 | $1.44 | 16.0% |
+| 44 | **Paw Wash Cup** — Blue, L | `CJSP370510904DW` | $3.38 | $8.33 | **$11.71** | $15 | $2.55 | 17.0% |
+\* PayPal 2.9% + $0.30 per transaction. **Ad spend is not included:** each order now leaves $1.36–$7.64
+of net after PayPal and the landed cost (median ≈ $2.5), so there is a real but thin budget for paid
+traffic — a $2–3 cost per purchase is the ceiling, not a daily ad budget to scale. Organic traffic
+(Instagram, Pinterest, word of mouth) and bundles still carry the store.
 
-**Price history.** 2026-11-29: thirty new SKUs added, each at $7–$32 and 4.2–9.4% net (see the table
-above). 2026-11-27 morning: whole range cut to $49/$59, $49/$54, $24, $15 and a $16 refill
+**Price history.** **2026-12-03: every price raised into the 15–20% net band** — e.g. Haven Bed $28 → $32
+and $35 → $39, SteamGroom $14 → $16 and $13 → $14, Stillwater $34 → $38 and $39 → $44, Pulse Tail $7 → $8,
+Knit Trio $12 → $14, filter refill $10 → $11.50; the full set is in the table above.
+2026-11-29: thirty new SKUs added, each at $7–$32 and 4.2–9.4% net at the prices of that day. 2026-11-27 morning: whole range cut to $49/$59, $49/$54, $24, $15 and a $16 refill
 (the "aggressive entry band"). Same day: the user set a **10% net-margin ceiling**, so every price was
 recomputed down again to $28/$35, $34/$39, $14/$13, $7 and a $10 refill, and ten new products were
 added at the same rule. Any Instagram, Pinterest or email copy made before this second cut still
@@ -112,8 +116,10 @@ quotes the old numbers — do not reuse it.
 - **Carry-Out Cat Bag** has 40,000 factory units; the other cat-carrier candidate
   (`CJJJCWGY02426`, black/blue/grey, $9.67–$12.04) showed **0 US inventory on every size**, which is
   why it was not used.
-- **Knit Trio** is the thinnest line in the store (4.4%) because its landed cost is high for a $12
-  set; if CJ moves freight again, this is the one to re-price first.
+- **Knit Trio** was the thinnest line before the raise (4.4% on a $12 set); at $14 it now sits at 17.6%.
+  The thinnest lines today are **SteamGroom blush pink (15.6%)**, **Treat Roller (15.8%)** and **Vinyl
+  Training Ball / Knit Pup (16.0%)** — a $0.50 freight move on any of them drops it under the 15% floor,
+  so re-check those four first.
 - The **Pulse Tail still ships to US street addresses only (no PO Boxes)** — the rule carries over.
 
 ### Sourcing notes — read before changing anything
@@ -351,10 +357,11 @@ on the same pages and match the table in §1.
 | **CJdropshipping** (`CJ6093490`) | **Everything on the store** | One account, one saved card (`mastercard 2526`), tracked shipping, 1–4 day processing. Product pages show live inventory and freight to the US. |
 | CJ US warehouse | — | Checked and rejected for these categories (see above). Worth re-checking quarterly — US stock would cut 5–7 days off delivery. |
 
-Rule of thumb: forty-four hero SKUs plus one refill, and **every retail price stays under a 10% net
-margin** (0% < margin < 10%, target 4–9%). When CJ moves freight or item price, re-check the landed
-cost before anything else: at these margins a $1 freight increase wipes a line out. Cheapest lines to
-re-price first are Knit Trio (4.4%), Pulse Tail (5.5%) and SteamGroom white (6.1%).
+Rule of thumb: forty-four hero SKUs plus one refill, and **every retail price carries a 15–20% net
+margin** (today 15.6–19.4%). When CJ moves freight or item price, re-check the landed cost before
+anything else: a $0.50 freight increase costs roughly 1.5–2 points of margin on a $10–$15 line, so the
+four thinnest lines (SteamGroom pink, Treat Roller, Vinyl Training Ball, Knit Pup) go under the floor
+first and must be re-priced upward, never left below 15%.
 
 ---
 
