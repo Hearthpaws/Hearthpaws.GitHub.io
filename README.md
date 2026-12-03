@@ -334,8 +334,8 @@ on the same pages and match the table in §1.
   *Checkout with PayPal* with an explanatory notice whenever *Deliver to* is South Korea, and the two shipping
   FAQ answers say the same. Every other product still ships to all six countries.
 - **Middle weights are interpolated, not individually quoted.** The three measured points per country sit
-  in the same narrow band below the US rate, and the site's prices carry 4–9 % net margin, so the band is
-  the buffer. Re-quote the exact SKU in CJ before the first order to any new country; the CJ freight tables
+  in the same narrow band below the US rate, and the site's prices carry 15–20 % net margin ($1.36–$7.64
+  of net per order), so the band is the buffer. Re-quote the exact SKU in CJ before the first order to any new country; the CJ freight tables
   are visible at checkout before payment without placing an order.
 - **Customs:** the UK, Canada and Japan quotes show no CJ customs fee line; Singapore quotes carry CJ's DDU
   notice (buyer pays any duty on inspection, <10 % of parcels). Nothing is collected at checkout for duty.
