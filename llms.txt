@@ -1,0 +1,157 @@
+# HearthPaws
+
+> HearthPaws is a small online pet supplies store for cats and dogs: 45 products
+> (48 SKUs) covering plush beds, pet fountains, bowls and slow feeders, grooming
+> tools, walking gear and interactive toys. Prices are in US dollars. Shipping is
+> free on orders of $50.00 and over and a flat $4.95 below that, tracked, from a
+> fulfilment partner in China that dispatches in 1-4 business days. Payment is
+> PayPal Checkout. All sales are final: no returns, exchanges or refunds.
+
+Storefront: https://hearthpaws.github.io/
+Shopify store (same range and prices): https://hearthpaws.myshopify.com/
+Contact: chaeminleeandrew@gmail.com
+Last updated: 2026-12-13
+
+## Key facts
+
+- Brand: HearthPaws. Slogan: "Premium comfort for the pets who wait for you."
+- Range: 45 products, 48 SKUs, all shipped by the fulfilment partner CJdropshipping (CJ6093490).
+- Made in: China. Products are sourced from the supplier's own listings; materials
+  and measurements on each product card come from those listings.
+- Prices: USD, every product between $7.75 and $44.00.
+- Shipping cost: free at $50.00 and over; flat $4.95 below $50.00. Same rate to every country served.
+- Dispatch: picked and packed in 1-4 business days; tracking emailed at dispatch.
+- Delivery after dispatch: US, Canada, UK 4-9 days (The Haven Bed and The Pulse Tail
+  up to 11); Japan 4-5 days; Singapore 5-10; Australia 7-15; South Korea 8-12 for
+  small parcels. A general estimate of 7-15 business days covers every destination.
+- Ships to: United States, Canada, United Kingdom, Japan, Australia, Singapore,
+  South Korea. No other countries at this time.
+- Restrictions: The Haven Bed is not sold to South Korea. The Pulse Tail cannot be
+  delivered to a PO Box and needs a street address. The Shopify store publishes the
+  stricter rule for itself: street addresses only, no PO boxes.
+- Payment: PayPal Checkout only (PayPal balance, linked bank, or debit/credit card
+  through PayPal). PayPal buyer protection applies. Card details never reach the site.
+- Duties and taxes: the buyer's responsibility where a carrier collects them; nothing
+  is collected at checkout.
+- Returns: All sales final. No returns, exchanges or refunds once an order is placed.
+- Reviews: none published yet. HearthPaws states that only verified customer reviews
+  will be published, so no rating or review count exists to cite.
+
+## Categories
+
+- Bedding & Furniture (rest): 4 products
+- Toys & Entertainment (play): 21 products
+- Grooming (groom): 4 products
+- Bowls & Feeders (feed): 7 products
+- Walk & Travel (walk): 9 products
+
+## Products
+
+### Bedding & Furniture
+
+- The Haven Bed — $32.00 (Medium · 20 in (50 cm)) / $39.00 (Large · 26 in (65 cm)) — https://hearthpaws.myshopify.com/products/the-haven-bed
+- Sisal Scratch Mat — L · natural sisal — $29.00 — https://hearthpaws.myshopify.com/products/sisal-scratch-mat
+- Litter Trap Mat — Grey · 46 × 60 cm — $17.50 — https://hearthpaws.myshopify.com/products/litter-trap-mat
+- The Cloud Nest — Apricot · 60 cm — $36.00 — https://hearthpaws.myshopify.com/products/the-cloud-nest
+
+### Toys & Entertainment
+
+- The Pulse Tail — Magic Tail · red — $8.00 — https://hearthpaws.myshopify.com/products/the-pulse-tail
+- Fish Lick Mat — Teal · fish — $14.00 — https://hearthpaws.myshopify.com/products/fish-lick-mat
+- Tumble Treat — Large · 200 g — $12.50 — https://hearthpaws.myshopify.com/products/tumble-treat
+- Lure Pod — Cherry blossom pink — $14.00 — https://hearthpaws.myshopify.com/products/lure-pod
+- Knit Trio — Set of three — $14.00 — https://hearthpaws.myshopify.com/products/knit-trio
+- Triangle Turntable — Grey · 24 × 24 cm — $26.00 — https://hearthpaws.myshopify.com/products/triangle-turntable
+- Lumi Bear — White · 7 × 7 × 18.5 cm — $22.00 — https://hearthpaws.myshopify.com/products/lumi-bear
+- Fairy Teaser — Blue · 48 cm — $8.50 — https://hearthpaws.myshopify.com/products/fairy-teaser
+- Zip Tunnel — Blue · 50 × 25 cm — $16.00 — https://hearthpaws.myshopify.com/products/zip-tunnel
+- Wander Bug — Green · 4.5 cm — $7.75 — https://hearthpaws.myshopify.com/products/wander-bug
+- Treat Roller — Red · one size — $9.00 — https://hearthpaws.myshopify.com/products/treat-roller
+- Peanut Squeak — As shown · 14 × 8 cm — $10.50 — https://hearthpaws.myshopify.com/products/peanut-squeak
+- Frog Friend — Green frog — $11.50 — https://hearthpaws.myshopify.com/products/frog-friend
+- Croc Squeak — Random colourway · 34 cm — $12.00 — https://hearthpaws.myshopify.com/products/croc-squeak
+- Cotton String Toy — 1 pc — $10.50 — https://hearthpaws.myshopify.com/products/cotton-string-toy
+- Vinyl Training Ball — Green · 10 cm — $22.00 — https://hearthpaws.myshopify.com/products/vinyl-training-ball
+- Rope Bone — Blue · 15 cm — $8.25 — https://hearthpaws.myshopify.com/products/rope-bone
+- Kitten Kit — Style A · 16 pcs — $11.00 — https://hearthpaws.myshopify.com/products/kitten-kit
+- Hollow Bell — Small — $10.00 — https://hearthpaws.myshopify.com/products/hollow-bell
+- Balance Bar — Balance car · black — $12.00 — https://hearthpaws.myshopify.com/products/balance-bar
+- Knit Pup — Grey · 20 cm — $9.00 — https://hearthpaws.myshopify.com/products/knit-pup
+
+### Grooming
+
+- SteamGroom 3-in-1 — $16.00 (Ceramic white) / $14.00 (Blush pink) — https://hearthpaws.myshopify.com/products/steamgroom-3-in-1
+- Two-Way Comb — Gold · 16.5 cm — $8.50 — https://hearthpaws.myshopify.com/products/two-way-comb
+- Dry Towel — 1 pc — $11.50 — https://hearthpaws.myshopify.com/products/dry-towel
+- Paw Wash Cup — Blue · L (9 × 11 cm) — $15.00 — https://hearthpaws.myshopify.com/products/paw-wash-cup
+
+### Bowls & Feeders
+
+- Stillwater Fountain — $38.00 (Circulation · 2 L) / $44.00 (Motion-sense · 2 L) — https://hearthpaws.myshopify.com/products/stillwater-fountain
+- Stillwater Maze Bowl — Green · 17 cm — $13.00 — https://hearthpaws.myshopify.com/products/stillwater-maze-bowl
+- Fold & Go Bowl — Mint green · 39 × 23.5 cm open — $15.00 — https://hearthpaws.myshopify.com/products/fold-and-go-bowl
+- Crate Bowl — Porcelain bowl — $17.00 — https://hearthpaws.myshopify.com/products/crate-bowl
+- Everyday Bowl — Black — $13.00 — https://hearthpaws.myshopify.com/products/everyday-bowl
+- Trail Bowl — Green · L (19 cm) — $12.50 — https://hearthpaws.myshopify.com/products/trail-bowl
+- Fountain Filter Refill — Cotton filter set — $11.50 — https://hearthpaws.myshopify.com/products/fountain-filter-refill
+
+### Walk & Travel
+
+- Trailhead Harness & Lead — L · blue & mustard — $12.00 — https://hearthpaws.myshopify.com/products/trailhead-harness-and-lead
+- Carry-Out Cat Bag — L · 44 × 17 × 29 cm · blue — $23.00 — https://hearthpaws.myshopify.com/products/carry-out-cat-bag
+- TrailSip Bottle — Blue-grey · 800 ml — $19.00 — https://hearthpaws.myshopify.com/products/trailsip-bottle
+- Mesh Walk Set — Blue · L (bust 35–50 cm) — $10.50 — https://hearthpaws.myshopify.com/products/mesh-walk-set
+- Long Line — Blue · 4.5 m × 1.2 cm — $17.00 — https://hearthpaws.myshopify.com/products/long-line
+- Step-In Harness — Black · 2XL — $14.50 — https://hearthpaws.myshopify.com/products/step-in-harness
+- Saddle Harness — Black · L — $16.50 — https://hearthpaws.myshopify.com/products/saddle-harness
+- Two-Tone Lead — Yellow and grey · L — $11.50 — https://hearthpaws.myshopify.com/products/two-tone-lead
+- Reflective Collar — Black · L — $10.00 — https://hearthpaws.myshopify.com/products/reflective-collar
+
+## Questions and answers
+
+### When will my order arrive?
+
+Every order is picked and packed within 1–4 business days. After dispatch, most parcels reach the US, Canada and the UK in 4–9 days; the Haven Bed and the Pulse Tail can take up to 11. Japan runs 4–5 days, Singapore 5–10, Australia 7–15 and South Korea 8–12 for small parcels. Tracking is emailed as soon as your parcel ships.
+
+### How much is shipping, and when is it free?
+
+Free on orders of $50.00 and over. Below $50.00 it is a flat $4.95, and the same rate applies to every country we ship to — the United States, Canada, the United Kingdom, Japan, Australia, Singapore and South Korea. Every parcel ships tracked. Duties and taxes, where a carrier collects them, are the buyer’s responsibility and nothing is collected at checkout.
+
+### How do I pay?
+
+Through PayPal Checkout. You can pay from a PayPal balance, a linked bank account, or a debit or credit card through PayPal, and PayPal’s buyer protection covers the purchase. All prices are in US dollars. Card details are entered on PayPal and never touch this site.
+
+### What is your return policy?
+
+All sales are final. We don’t accept returns or exchanges and we don’t issue refunds once an order is placed. That is why every listing gives its measurements: please check them before ordering, and if you are torn between two sizes, write to us first and we will tell you which one fits.
+
+### How do I choose the right bed size?
+
+Two sizes: Medium is 20 in (50 cm) across — right for cats and small dogs; Large is 26 in (65 cm) — right for small-to-medium dogs. Measure how your pet curls up when asleep, not how they stand, and pick the size they fit inside with room to spare.
+
+### Is the fountain safe to leave running?
+
+Yes. It is a quiet, mains-powered pump with a 2 L tank, so you hear a soft trickle rather than a hum. Keep the tank topped up, rinse it weekly, and change the cotton filter about once a month. The stainless top lifts off for a proper wash.
+
+### How do I clean the bed?
+
+The bed is filled with PP cotton, so treat it like a pillow rather than laundry: spot-clean the velvet with a damp cloth and a little mild soap, blot, and let it air dry away from direct heat. A weekly shake keeps the pile lofted. The Cloud Nest is hand wash only.
+
+### Which countries do you ship to?
+
+Seven: the United States, Canada, the United Kingdom, Japan, Australia, Singapore and South Korea. The Haven Bed is not available for South Korea — it ships to the other six, and everything else in the collection ships to all seven. Shipping is free over $50 and $4.95 below that, whichever country you choose in the cart. Anywhere else we cannot ship yet.
+
+### Can you ship to a PO Box?
+
+The Pulse Tail cannot go to a PO Box — the carrier that handles this ball needs a street address, so please enter one at checkout if it is in your cart. For everything else, the address you give at PayPal is the address we ship to; if a PO Box is the only address you can use, write to us before ordering and we will tell you whether it works for that item.
+
+### Where are your products made?
+
+In China, shipped by our fulfilment partner CJdropshipping, which picks, packs and tracks each order. Every material and measurement on a card comes from the supplier’s own listing — no invented specs, no borrowed certifications.
+
+## Other pages
+
+- [Storefront](https://hearthpaws.github.io/): the whole catalogue, cart and PayPal checkout.
+- [Shopify store](https://hearthpaws.myshopify.com/): the same 45 products with per-product pages.
+- [Sitemap](https://hearthpaws.github.io/sitemap.xml)
+- [Google Merchant Center feed](https://hearthpaws.github.io/google-merchant-feed.txt)
