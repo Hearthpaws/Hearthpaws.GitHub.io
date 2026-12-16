@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="HearthPaws">
+  <title>HearthPaws</title>
+  <rect width="64" height="64" rx="14" fill="#ea7808"/>
+  <g fill="#ffffff">
+    <ellipse cx="32" cy="42.6" rx="12.2" ry="9.3"/>
+    <ellipse cx="17.9" cy="30.4" rx="5.6" ry="6.9"/>
+    <ellipse cx="46.1" cy="30.4" rx="5.6" ry="6.9"/>
+    <ellipse cx="25.4" cy="20.2" rx="4.8" ry="6"/>
+    <ellipse cx="38.6" cy="20.2" rx="4.8" ry="6"/>
+  </g>
+</svg>
