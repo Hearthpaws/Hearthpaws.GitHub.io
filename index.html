@@ -2443,6 +2443,10 @@ section[id],main [id]{scroll-margin-top:calc(var(--head) - 6px)}
   chipsBar.addEventListener("click", function (e) {
     var chip = e.target.closest(".chip"); if (!chip) return;
     filter = chip.getAttribute("data-chip");
+    $$(".chip", chipsBar).forEach(function (ch) {
+      ch.setAttribute("aria-pressed", ch.getAttribute("data-chip") === filter ? "true" : "false");
+    });
+    moveSegThumb();
     applyShop({ animate: true });
     if (seg && seg.scrollWidth > seg.clientWidth + 4) {
       var target = chip.offsetLeft - (seg.clientWidth - chip.offsetWidth) / 2;
