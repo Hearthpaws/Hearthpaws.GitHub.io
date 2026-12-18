@@ -88,14 +88,15 @@ Stillwater Fountain (13.1%) and SteamGroom white (14.4%) held at the owner's req
 | Grooming & Hydration | `#grooming` | 11 cards, 8 shown first |
 | Marquee | — | "Trusted care for your furry companions" |
 | Reviews | `#reviews` | "Verified reviews — coming soon" |
-| About / FAQs | `#about` `#faqs` | honest copy, 10 answers (the 10 are the `FAQPage` schema) |
+| About / FAQs | `#about` `#faqs` | honest copy, 13 answers (the 13 are the `FAQPage` schema) |
+| Track Your Order | `#track` | tracking-number lookup, carrier hint, 17TRACK / ParcelsApp / carrier links, delivery timeline, recent lookups |
 | Trust badges | `#service` | shipping, service, PayPal, all sales final |
 | Footer | — | customer care, policies (modals), PayPal badge |
 
 ## AEO / GEO (answer engines, 2026-12-13)
 
 - **`<head>` JSON-LD** is one `@graph`: `Organization` (+ logo, contact, `areaServed`,
-  `hasMerchantReturnPolicy`), `WebSite`, `FAQPage` (10 questions, word-for-word the visible
+  `hasMerchantReturnPolicy`), `WebSite`, `FAQPage` (13 questions, word-for-word the visible
   `#faqs`) and `ItemList` of all 95 `Product` nodes (USD price, `InStock`, image, brand,
   category, buy link).
 - **`llms.txt`** carries the same facts in Markdown for LLM crawlers.
@@ -128,6 +129,34 @@ in `CATALOG`, the card prices, the PayPal form or the JSON-LD changed.
 - **Magnetic buttons** — `.pill`, `.btn-add`, `.checkout` nudge toward a fine pointer
   (skipped for touch and `prefers-reduced-motion`).
 - **Micro-interactions** — Add to Cart → "Added" with tick pop, cart badge pop, toasts, heart pop.
+
+## Track Your Order (2026-12-18)
+
+`#track` (linked from the header nav, mobile menu, footer and `#faqs`) is a static, client-only
+tracking helper. Nothing is sent to a server from the page itself.
+
+- **Input** (`#trackInput`, `#trackForm`) — normalises a pasted number (spaces stripped, uppercased),
+  validates 6–40 characters of `A–Z 0–9 -`, and rejects anything else with an inline message.
+  `?track=<number>` (or `?tracking=`) prefills and looks up on load.
+- **Carrier hint** — pattern match only: `YT…` YunExpress, `1Z…` UPS, `94/92/93/82/95…` USPS,
+  `CJ…` CJPacket / CJdropshipping, `AA#########AA` cross-border postal, otherwise auto-detect.
+- **Outbound links** (new tab, `rel="noopener"`): 17TRACK `https://t.17track.net/en#nums=<NUM>`,
+  ParcelsApp `https://parcelsapp.com/en/tracking/<NUM>`, plus the carrier's own page when known —
+  YunTrack `https://www.yuntrack.com/parcelTracking?id=<NUM>`, USPS
+  `https://tools.usps.com/go/TrackConfirmAction?tLabels=<NUM>`, UPS
+  `https://www.ups.com/track?tracknum=<NUM>`.
+- **Timeline** — the standard HearthPaws journey: Order placed → Processing 1–3 business days →
+  In transit 7–15 business days → Delivered. It is a guide, not live status; live scans open on
+  the tracker.
+- **Recent lookups** — up to 6 tracking numbers in `localStorage` key `hearthpaws-track-recent-v1`
+  (numbers only, never a name, address or email). Click a chip to re-run, × removes one, Clear
+  empties the list.
+- **Copy** — copy the number to the clipboard (with `execCommand` fallback).
+- **FAQs** — three tracking questions live in the main `#faqs` list so `tools/build_aeo.py` puts
+  them into the `FAQPage` schema and `llms.txt`.
+- **Operator flow** — after a CJ order is paid, email the buyer every tracking number with the link
+  `https://hearthpaws.github.io/#track` and register the parcel with the `parcel` skill; see
+  `/workspace/pet-store/README.md` §4 and the PayPal order-watch scheduled action.
 
 ## Related
 
