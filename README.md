@@ -106,6 +106,29 @@ Stillwater Fountain (13.1%) and SteamGroom white (14.4%) held at the owner's req
   `CATALOG`), then run `python3 tools/build_aeo.py` — it reads `index.html` and
   `google-merchant-feed.txt`, so the schema cannot drift from what a shopper sees.
 
+## Storefront UI (2026-12-18)
+
+The shop section (`#shop`) has a client-side UI kit layered on the static product cards. Nothing
+in `CATALOG`, the card prices, the PayPal form or the JSON-LD changed.
+
+- **Segmented control** — the category filter (`#segControl`) with a sliding thumb; still
+  `.chip[data-chip]`, so the header menu and category cards drive it too.
+- **Inline search** (`#shopSearch`) — matches name, category, variant label, SKU and card note
+  across all 45 products; the header search modal (`#searchPanel`) has the same fields + count.
+- **Sort dropdown** (`#sortDrop`) — Featured / Price low-high / high-low / Name A–Z, Z–A.
+- **Max price slider** (`#maxPrice`, $5–$50, "Any price" at 50) + **Reset filters**.
+- **Toggle switches** — Compact view (5-column grid) and Favorites only; hearts on every card
+  save to `localStorage` key `hearthpaws-favs-v1`.
+- **Long press / keyboard Enter on a card** opens **Quick View** (`#quickView`) after 500 ms;
+  a short click keeps its old behaviour. Cards carry a heart button and a press ring.
+- **Skeleton UI** — `.card-media` shimmers until its image loads (`loaded` class); a 250 ms
+  `.skel-grid` skeleton plays on filter/sort transitions.
+- **Progress bars** — cart free-shipping meter `#shipMeter` (real $50 / $4.95 maths, ARIA
+  progressbar, green "complete" state) and the 3px scroll progress bar `#scrollProgress`.
+- **Magnetic buttons** — `.pill`, `.btn-add`, `.checkout` nudge toward a fine pointer
+  (skipped for touch and `prefers-reduced-motion`).
+- **Micro-interactions** — Add to Cart → "Added" with tick pop, cart badge pop, toasts, heart pop.
+
 ## Related
 
 - **Old URL (redirects here):** <https://chaeminleeandrew-blip.github.io/Hearthpaws/>
