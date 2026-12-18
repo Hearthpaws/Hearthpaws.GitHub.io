@@ -1,7 +1,7 @@
 # HearthPaws
 
-> HearthPaws is a small online pet supplies store for cats and dogs: 45 products
-> (48 SKUs) covering plush beds, pet fountains, bowls and slow feeders, grooming
+> HearthPaws is a small online pet supplies store for cats and dogs: 95 products
+> (98 SKUs) covering plush beds, pet fountains, bowls and slow feeders, grooming
 > tools, walking gear and interactive toys. Prices are in US dollars. Shipping is
 > free on orders of $50.00 and over and a flat $4.95 below that, tracked, from a
 > fulfilment partner in China that dispatches in 1-4 business days. Payment is
@@ -10,15 +10,15 @@
 Storefront: https://hearthpaws.github.io/
 Shopify store (same range and prices): https://hearthpaws.myshopify.com/
 Contact: chaeminleeandrew@gmail.com
-Last updated: 2026-12-13
+Last updated: 2026-12-18
 
 ## Key facts
 
 - Brand: HearthPaws. Slogan: "Premium comfort for the pets who wait for you."
-- Range: 45 products, 48 SKUs, all shipped by the fulfilment partner CJdropshipping (CJ6093490).
+- Range: 95 products, 98 SKUs, all shipped by the fulfilment partner CJdropshipping (CJ6093490).
 - Made in: China. Products are sourced from the supplier's own listings; materials
   and measurements on each product card come from those listings.
-- Prices: USD, every product between $7.75 and $44.00.
+- Prices: USD, every product between $7.75 and $46.00.
 - Shipping cost: free at $50.00 and over; flat $4.95 below $50.00. Same rate to every country served.
 - Dispatch: picked and packed in 1-4 business days; tracking emailed at dispatch.
 - Delivery after dispatch: US, Canada, UK 4-9 days (The Haven Bed and The Pulse Tail
@@ -39,11 +39,11 @@ Last updated: 2026-12-13
 
 ## Categories
 
-- Bedding & Furniture (rest): 4 products
+- Bedding & Furniture (rest): 19 products
 - Toys & Entertainment (play): 21 products
-- Grooming (groom): 4 products
-- Bowls & Feeders (feed): 7 products
-- Walk & Travel (walk): 9 products
+- Grooming (groom): 19 products
+- Bowls & Feeders (feed): 18 products
+- Walk & Travel (walk): 18 products
 
 ## Products
 
@@ -53,6 +53,21 @@ Last updated: 2026-12-13
 - Sisal Scratch Mat — L · natural sisal — $29.00 — https://hearthpaws.myshopify.com/products/sisal-scratch-mat
 - Litter Trap Mat — Grey · 46 × 60 cm — $17.50 — https://hearthpaws.myshopify.com/products/litter-trap-mat
 - The Cloud Nest — Apricot · 60 cm — $36.00 — https://hearthpaws.myshopify.com/products/the-cloud-nest
+- The Radiator Perch — White — $27.50 — https://hearthpaws.github.io/#shop
+- The Window Nook — Grey & pink · upgraded — $32.00 — https://hearthpaws.github.io/#shop
+- The Cocoon Sack — White · S — $13.50 — https://hearthpaws.github.io/#shop
+- The Basecamp Tent — Military green · S — $20.00 — https://hearthpaws.github.io/#shop
+- The Lattice Cradle — Small — $27.00 — https://hearthpaws.github.io/#shop
+- The Fleece Warmer — S — $13.50 — https://hearthpaws.github.io/#shop
+- The Washable Nest — Light green · M — $25.50 — https://hearthpaws.github.io/#shop
+- The Plush Throw — Yellow · 50 × 36 cm — $13.00 — https://hearthpaws.github.io/#shop
+- The Cozy Quilt — Grey · S — $16.50 — https://hearthpaws.github.io/#shop
+- The Teepee Hideout — White with ball · S — $34.50 — https://hearthpaws.github.io/#shop
+- The Swivel Hammock — Grey cushion — $14.50 — https://hearthpaws.github.io/#shop
+- The Foldaway Villa — Brown · small — $24.00 — https://hearthpaws.github.io/#shop
+- The Hooded Nest — Coffee · 40 cm — $17.00 — https://hearthpaws.github.io/#shop
+- The Curve Scratcher — Small · natural — $33.50 — https://hearthpaws.github.io/#shop
+- The Shaggy Pad — Gradient grey · XS — $16.00 — https://hearthpaws.github.io/#shop
 
 ### Toys & Entertainment
 
@@ -84,6 +99,21 @@ Last updated: 2026-12-13
 - Two-Way Comb — Gold · 16.5 cm — $8.50 — https://hearthpaws.myshopify.com/products/two-way-comb
 - Dry Towel — 1 pc — $11.50 — https://hearthpaws.myshopify.com/products/dry-towel
 - Paw Wash Cup — Blue · L (9 × 11 cm) — $15.00 — https://hearthpaws.myshopify.com/products/paw-wash-cup
+- Trim Pair — Large · OPP bag — $11.00 — https://hearthpaws.github.io/#shop
+- The Grooming Bib — Grey — $10.50 — https://hearthpaws.github.io/#shop
+- The Quiet Nail Trimmer — Black — $16.00 — https://hearthpaws.github.io/#shop
+- Fur Catcher Comb — Single-line head · large — $15.00 — https://hearthpaws.github.io/#shop
+- The Two-Sided Brush — Pink · 7 × 17.5 cm — $10.50 — https://hearthpaws.github.io/#shop
+- The Rake Comb Set — Green — $24.00 — https://hearthpaws.github.io/#shop
+- The Groom Sling — Green · XS — $16.00 — https://hearthpaws.github.io/#shop
+- The Bathing Glove — Green — $16.00 — https://hearthpaws.github.io/#shop
+- The Release Brush — Yellow — $10.50 — https://hearthpaws.github.io/#shop
+- The Tear-Stain Comb — Black — $9.50 — https://hearthpaws.github.io/#shop
+- The Breeze Dryer — White · US plug — $40.50 — https://hearthpaws.github.io/#shop
+- The Nail Grinder — White · 1 pc — $11.00 — https://hearthpaws.github.io/#shop
+- The Steam Comb — White — $18.00 — https://hearthpaws.github.io/#shop
+- The Corner Groomer — Blue — $12.50 — https://hearthpaws.github.io/#shop
+- The Slicker Brush — Green — $15.00 — https://hearthpaws.github.io/#shop
 
 ### Bowls & Feeders
 
@@ -94,6 +124,17 @@ Last updated: 2026-12-13
 - Everyday Bowl — Black — $13.00 — https://hearthpaws.myshopify.com/products/everyday-bowl
 - Trail Bowl — Green · L (19 cm) — $12.50 — https://hearthpaws.myshopify.com/products/trail-bowl
 - Fountain Filter Refill — Cotton filter set — $11.50 — https://hearthpaws.myshopify.com/products/fountain-filter-refill
+- The Autofeed Bowl — White — $39.00 — https://hearthpaws.github.io/#shop
+- The Timed Feeder — Black — $46.00 — https://hearthpaws.github.io/#shop
+- The Press Feeder — One size — $29.00 — https://hearthpaws.github.io/#shop
+- The Portion Scale Bowl — White — $26.00 — https://hearthpaws.github.io/#shop
+- The Circular Fountain — 2.5 L · standard — $29.50 — https://hearthpaws.github.io/#shop
+- The Tilted Cat Bowl — Pink — $19.00 — https://hearthpaws.github.io/#shop
+- The Ceramic Plate — Blue · small — $25.50 — https://hearthpaws.github.io/#shop
+- The Drinking Fountain — Grey — $39.50 — https://hearthpaws.github.io/#shop
+- The Medicine Feeder — One size — $9.00 — https://hearthpaws.github.io/#shop
+- The Glass Bowl & Stand — Bowl & shelf · 480 ml — $25.50 — https://hearthpaws.github.io/#shop
+- The Tilting Bowl Rack — Black · Style A — $20.00 — https://hearthpaws.github.io/#shop
 
 ### Walk & Travel
 
@@ -106,6 +147,15 @@ Last updated: 2026-12-13
 - Saddle Harness — Black · L — $16.50 — https://hearthpaws.myshopify.com/products/saddle-harness
 - Two-Tone Lead — Yellow and grey · L — $11.50 — https://hearthpaws.myshopify.com/products/two-tone-lead
 - Reflective Collar — Black · L — $10.00 — https://hearthpaws.myshopify.com/products/reflective-collar
+- The Everyday Lead — Black · 0.8 cm — $9.00 — https://hearthpaws.github.io/#shop
+- The Stretch Lead — Black · S — $12.50 — https://hearthpaws.github.io/#shop
+- The Mesh Walk Harness — Blue-green · S — $22.00 — https://hearthpaws.github.io/#shop
+- The Chest-Strap Lead Set — Black · L — $18.00 — https://hearthpaws.github.io/#shop
+- The Cat Harness — Black · L — $12.00 — https://hearthpaws.github.io/#shop
+- The Bungee Lead — Black · buckle — $13.50 — https://hearthpaws.github.io/#shop
+- The Raincoat Lead — Transparent · 77 × 73 cm — $17.00 — https://hearthpaws.github.io/#shop
+- The Bow Walk Set — Pink · Style A · L — $23.50 — https://hearthpaws.github.io/#shop
+- The Retract Lead — Black · 3 m — $10.00 — https://hearthpaws.github.io/#shop
 
 ## Questions and answers
 
@@ -152,6 +202,6 @@ In China, shipped by our fulfilment partner CJdropshipping, which picks, packs a
 ## Other pages
 
 - [Storefront](https://hearthpaws.github.io/): the whole catalogue, cart and PayPal checkout.
-- [Shopify store](https://hearthpaws.myshopify.com/): the same 45 products with per-product pages.
+- [Shopify store](https://hearthpaws.myshopify.com/): the same 95 products with per-product pages.
 - [Sitemap](https://hearthpaws.github.io/sitemap.xml)
 - [Google Merchant Center feed](https://hearthpaws.github.io/google-merchant-feed.txt)

@@ -16,7 +16,7 @@ import csv, html, json, re, os, sys
 SITE = "https://hearthpaws.github.io/"
 SHOP = "https://hearthpaws.myshopify.com/"
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repo root
-TODAY = "2026-12-13"
+TODAY = "2026-12-18"
 
 CATS = {
     "rest":  "Bedding & Furniture",
@@ -147,8 +147,8 @@ def jsonld(cat, product_items, faq_pairs):
                 "email": "chaeminleeandrew@gmail.com",
                 "slogan": "Premium comfort for the pets who wait for you.",
                 "description": (
-                    "HearthPaws is a small online pet supplies store selling 45 products "
-                    "(48 SKUs) for cats and dogs: plush beds, pet fountains and bowls, "
+                    "HearthPaws is a small online pet supplies store selling 95 products "
+                    "(98 SKUs) for cats and dogs: plush beds, pet fountains and bowls, "
                     "grooming tools, walking gear and interactive toys. Orders ship tracked "
                     "from the fulfilment partner in 1-4 business days; shipping is free over "
                     "$50 and a flat $4.95 below that. Payment is PayPal Checkout. All sales "
@@ -211,7 +211,7 @@ def jsonld(cat, product_items, faq_pairs):
                 "@type": "ItemList",
                 "@id": SITE + "#catalogue",
                 "name": "HearthPaws product catalogue",
-                "description": "All 45 HearthPaws products for cats and dogs, in US dollars.",
+                "description": "All 95 HearthPaws products for cats and dogs, in US dollars.",
                 "numberOfItems": len(product_items),
                 "itemListOrder": "https://schema.org/ItemListUnordered",
                 "itemListElement": product_items,
@@ -230,8 +230,8 @@ def llms_txt(cat, faq_pairs, feed):
     a = lines.append
     a("# HearthPaws")
     a("")
-    a("> HearthPaws is a small online pet supplies store for cats and dogs: 45 products")
-    a("> (48 SKUs) covering plush beds, pet fountains, bowls and slow feeders, grooming")
+    a("> HearthPaws is a small online pet supplies store for cats and dogs: 95 products")
+    a("> (98 SKUs) covering plush beds, pet fountains, bowls and slow feeders, grooming")
     a("> tools, walking gear and interactive toys. Prices are in US dollars. Shipping is")
     a("> free on orders of $50.00 and over and a flat $4.95 below that, tracked, from a")
     a("> fulfilment partner in China that dispatches in 1-4 business days. Payment is")
@@ -245,10 +245,10 @@ def llms_txt(cat, faq_pairs, feed):
     a("## Key facts")
     a("")
     a("- Brand: HearthPaws. Slogan: \"Premium comfort for the pets who wait for you.\"")
-    a("- Range: 45 products, 48 SKUs, all shipped by the fulfilment partner CJdropshipping (CJ6093490).")
+    a("- Range: 95 products, 98 SKUs, all shipped by the fulfilment partner CJdropshipping (CJ6093490).")
     a("- Made in: China. Products are sourced from the supplier's own listings; materials")
     a("  and measurements on each product card come from those listings.")
-    a("- Prices: USD, every product between $7.75 and $44.00.")
+    a("- Prices: USD, every product between $7.75 and $46.00.")
     a("- Shipping cost: free at $50.00 and over; flat $4.95 below $50.00. Same rate to every country served.")
     a("- Dispatch: picked and packed in 1-4 business days; tracking emailed at dispatch.")
     a("- Delivery after dispatch: US, Canada, UK 4-9 days (The Haven Bed and The Pulse Tail")
@@ -300,7 +300,7 @@ def llms_txt(cat, faq_pairs, feed):
     a("## Other pages")
     a("")
     a("- [Storefront](https://hearthpaws.github.io/): the whole catalogue, cart and PayPal checkout.")
-    a("- [Shopify store](https://hearthpaws.myshopify.com/): the same 45 products with per-product pages.")
+    a("- [Shopify store](https://hearthpaws.myshopify.com/): the same 95 products with per-product pages.")
     a("- [Sitemap](https://hearthpaws.github.io/sitemap.xml)")
     a("- [Google Merchant Center feed](https://hearthpaws.github.io/google-merchant-feed.txt)")
     a("")
