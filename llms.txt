@@ -10,7 +10,7 @@
 Storefront: https://hearthpaws.github.io/
 Shopify store (same range and prices): https://hearthpaws.myshopify.com/
 Contact: chaeminleeandrew@gmail.com
-Last updated: 2026-12-18
+Last updated: 2026-12-19
 
 ## Key facts
 
@@ -36,6 +36,44 @@ Last updated: 2026-12-18
 - Returns: All sales final. No returns, exchanges or refunds once an order is placed.
 - Reviews: none published yet. HearthPaws states that only verified customer reviews
   will be published, so no rating or review count exists to cite.
+
+## Pet Care Q&A Guides
+
+Practical, question-led guides for cat and dog owners. Each page opens with a direct
+answer, then the detail, and links to the HearthPaws products that help. General
+pet-care information, not veterinary advice.
+
+Guides hub: https://hearthpaws.github.io/guides/
+
+### How to Get a Cat to Drink More Water (and Choose a Pet Fountain)
+https://hearthpaws.github.io/guides/cat-drinking-water-fountain.html
+Why cats drink so little, how much water they need a day, and how a quiet pet fountain can help — a plain-English HearthPaws pet care guide.
+Questions answered: How much water should a cat drink a day? | Why is my cat not drinking much water? | Do cats really prefer running water from a fountain? | How do you introduce a pet fountain to a cat? | Where should water bowls go in a home with cats? | What else can you do to get a cat to drink more water? | When should you call a vet about your cat's drinking? | How often should I clean a cat fountain? | Is the motion-sense fountain better for shy cats? | My cat drinks from the tap. Is that okay? | Can I add juice or milk to my cat's water? | Does a fountain waste electricity?
+
+### How to Stop Cat Litter from Tracking All Over the Floor
+https://hearthpaws.github.io/guides/stop-cat-litter-tracking.html
+Why cats track litter through the house and how to stop it: the right mat at the tray exit, a better tray setup and the litter habits that make the difference.
+Questions answered: Why does my cat track litter everywhere? | What kind of mat actually stops litter tracking? | How do you set up a litter tray to reduce tracking? | How do you use a litter trap mat? | What litter is best for less tracking? | How do I keep the area around the litter tray clean? | My cat gets litter stuck between its toes — what helps? | When is tracking a sign of a problem? | Do litter trapping mats really work? | Which litter is least likely to track? | How often should I clean a litter trap mat? | My cat avoids the mat after I put it down. What should I do? | Should I trim the fur between my cat's paw pads?
+
+### How to Help an Anxious Dog or Cat Sleep Better
+https://hearthpaws.github.io/guides/anxious-pet-sleep-better.html
+A calm bedtime routine, the right enclosed bed and simple calming cues that help an anxious dog or cat settle at night — plus when to see a vet.
+Questions answered: Why does my anxious dog or cat wake up at night? | What kind of bed helps an anxious pet sleep? | Where should an anxious pet sleep? | How do you build a calming bedtime routine for a dog or cat? | What calming products help an anxious pet sleep? | Should an anxious dog sleep in your bed or its own? | Why does my cat wake me at 4 or 5 am? | When should you see a vet about your pet's sleep? | Do cave beds really help anxious cats and dogs? | What size bed should an anxious pet have? | Can I give my dog melatonin or Benadryl to sleep? | Why is my older cat yowling at night? | Should I leave a light on for my pet?
+
+### How to Groom Shedding Pets at Home Without Stressing Them Out
+https://hearthpaws.github.io/guides/groom-shedding-pets-at-home.html
+Short, calm grooming sessions, the right brush for the coat, and safe nail and bath routines for shedding dogs and cats — a HearthPaws pet care guide.
+Questions answered: How often should you brush a shedding dog or cat? | Which brush or comb should you use on a shedding pet? | How do you brush a cat or dog without stressing them? | How do you deal with matted fur safely? | How do you trim nails at home without a fight? | How do you bathe and dry a pet at home? | When should you call a professional groomer or the vet? | Should I shave my double-coated dog in summer? | Is it safe to cut mats out with scissors? | How often should I trim my dog's nails? | My cat hates being brushed. What can I do? | How do I stop hair flying around while brushing?
+
+### How to Keep Indoor Cats Entertained When You Are Away
+https://hearthpaws.github.io/guides/indoor-cat-entertainment-away.html
+How to set up a room, pick self-playing toys and feed a puzzle so an indoor cat stays busy and calm while you are out — a HearthPaws pet care guide.
+Questions answered: How long can a cat be left alone during the day? | Why do indoor cats get bored — and how does it show? | Which toys can a cat play with while you are out? | How do you set up a room for a cat left alone? | How do you keep a cat busy with food while you are out? | How do you stop a cat from being destructive when bored? | Do automatic toys help with separation anxiety? | Is it okay to leave my cat alone while I go to work? | Can I leave a laser toy running for my cat? | Do automatic cat toys need batteries or charging? | Is it safe to leave a string toy out for my cat? | My cat ignores every toy. What else can I try?
+
+### What to Pack for Stress-Free Dog Walks and Travel
+https://hearthpaws.github.io/guides/dog-walk-travel-packing-list.html
+A practical dog walking and travel packing list: harness and lead, water bottle and bowl, car safety and the extras that keep a trip calm — HearthPaws guide.
+Questions answered: What should be in a dog walking bag? | What should you pack for a dog road trip or weekend away? | How do you keep a dog calm in the car? | Which harness or lead is best for walks? | How do you make a trip to a new place less stressful? | What about wet-weather walks and muddy paws? | What should you do with a dog in a car on a hot day? | What should always be in a dog walking bag? | Do dogs need water on short walks? | How do I stop my dog pulling on the lead? | Is a retractable lead okay for walks? | What should I pack for a dog's first night away from home?
 
 ## Categories
 
@@ -214,6 +252,7 @@ Not always. An order with several items can be split into more than one parcel, 
 ## Other pages
 
 - [Storefront](https://hearthpaws.github.io/): the whole catalogue, cart and PayPal checkout.
+- [Pet Care Q&A Guides](https://hearthpaws.github.io/guides/): six practical guides for cat and dog owners.
 - [Shopify store](https://hearthpaws.myshopify.com/): the same 95 products with per-product pages.
 - [Sitemap](https://hearthpaws.github.io/sitemap.xml)
 - [Google Merchant Center feed](https://hearthpaws.github.io/google-merchant-feed.txt)

@@ -16,7 +16,7 @@ import csv, html, json, re, os, sys
 SITE = "https://hearthpaws.github.io/"
 SHOP = "https://hearthpaws.myshopify.com/"
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repo root
-TODAY = "2026-12-18"
+TODAY = "2026-12-19"
 
 CATS = {
     "rest":  "Bedding & Furniture",
@@ -27,6 +27,14 @@ CATS = {
 }
 
 src = open(os.path.join(HERE, "index.html"), encoding="utf-8").read()
+
+
+def guides_manifest():
+    """Read guides/guides.json (written by tools/build_guides.py) if present."""
+    path = os.path.join(HERE, "guides", "guides.json")
+    if not os.path.exists(path):
+        return []
+    return json.load(open(path, encoding="utf-8")).get("guides", [])
 
 
 def catalog():
@@ -127,7 +135,7 @@ def build_products(cat, feed):
     return items
 
 
-def jsonld(cat, product_items, faq_pairs):
+def jsonld(cat, product_items, faq_pairs, guides=None):
     graph = {
         "@context": "https://schema.org",
         "@graph": [
@@ -218,10 +226,36 @@ def jsonld(cat, product_items, faq_pairs):
             },
         ],
     }
+    if guides:
+        graph["@graph"].append({
+            "@type": "ItemList",
+            "@id": SITE + "#guides",
+            "name": "HearthPaws Pet Care Q&A Guides",
+            "description": (
+                "Question-led pet care guides for cat and dog owners: a direct answer "
+                "first, then the detail and links to HearthPaws products that help."
+            ),
+            "numberOfItems": len(guides),
+            "itemListOrder": "https://schema.org/ItemListOrderAscending",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": i + 1,
+                    "item": {
+                        "@type": "Article",
+                        "name": g["title"],
+                        "url": g["url"],
+                        "description": g["meta_description"],
+                        "image": SITE + "assets/" + g["hero_img"],
+                    },
+                }
+                for i, g in enumerate(guides)
+            ],
+        })
     return json.dumps(graph, ensure_ascii=False, separators=(",", ":"))
 
 
-def llms_txt(cat, faq_pairs, feed):
+def llms_txt(cat, faq_pairs, feed, guides=None):
     by_cat = {}
     for pid, p in cat.items():
         by_cat.setdefault(p["cat"], []).append(p)
@@ -267,6 +301,21 @@ def llms_txt(cat, faq_pairs, feed):
     a("- Reviews: none published yet. HearthPaws states that only verified customer reviews")
     a("  will be published, so no rating or review count exists to cite.")
     a("")
+    if guides:
+        a("## Pet Care Q&A Guides")
+        a("")
+        a("Practical, question-led guides for cat and dog owners. Each page opens with a direct")
+        a("answer, then the detail, and links to the HearthPaws products that help. General")
+        a("pet-care information, not veterinary advice.")
+        a("")
+        a(f"Guides hub: {SITE}guides/")
+        a("")
+        for g in guides:
+            a(f"### {g['title']}")
+            a(g["url"])
+            a(g["meta_description"])
+            a("Questions answered: " + " | ".join(g.get("all_questions", [])))
+            a("")
     a("## Categories")
     a("")
     for code, label in CATS.items():
@@ -300,6 +349,7 @@ def llms_txt(cat, faq_pairs, feed):
     a("## Other pages")
     a("")
     a("- [Storefront](https://hearthpaws.github.io/): the whole catalogue, cart and PayPal checkout.")
+    a("- [Pet Care Q&A Guides](https://hearthpaws.github.io/guides/): six practical guides for cat and dog owners.")
     a("- [Shopify store](https://hearthpaws.myshopify.com/): the same 95 products with per-product pages.")
     a("- [Sitemap](https://hearthpaws.github.io/sitemap.xml)")
     a("- [Google Merchant Center feed](https://hearthpaws.github.io/google-merchant-feed.txt)")
@@ -347,32 +397,52 @@ def robots_txt():
     return "\n".join(out)
 
 
-def sitemap_xml():
-    return (
-        '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        "  <url>\n"
-        f"    <loc>{SITE}</loc>\n"
-        f"    <lastmod>{TODAY}</lastmod>\n"
-        "    <changefreq>weekly</changefreq>\n"
-        "    <priority>1.0</priority>\n"
-        "  </url>\n"
-        "  <url>\n"
-        f"    <loc>{SITE}llms.txt</loc>\n"
-        f"    <lastmod>{TODAY}</lastmod>\n"
-        "    <changefreq>weekly</changefreq>\n"
-        "    <priority>0.5</priority>\n"
-        "  </url>\n"
-        "</urlset>\n"
-    )
+def sitemap_xml(guides=None):
+    parts = [
+        "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n",
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n',
+        "  <url>\n",
+        f"    <loc>{SITE}</loc>\n",
+        f"    <lastmod>{TODAY}</lastmod>\n",
+        "    <changefreq>weekly</changefreq>\n",
+        "    <priority>1.0</priority>\n",
+        "  </url>\n",
+        "  <url>\n",
+        f"    <loc>{SITE}llms.txt</loc>\n",
+        f"    <lastmod>{TODAY}</lastmod>\n",
+        "    <changefreq>weekly</changefreq>\n",
+        "    <priority>0.5</priority>\n",
+        "  </url>\n",
+    ]
+    if guides:
+        parts += [
+            "  <url>\n",
+            f"    <loc>{SITE}guides/</loc>\n",
+            f"    <lastmod>{TODAY}</lastmod>\n",
+            "    <changefreq>monthly</changefreq>\n",
+            "    <priority>0.8</priority>\n",
+            "  </url>\n",
+        ]
+        for g in guides:
+            parts += [
+                "  <url>\n",
+                f"    <loc>{g['url']}</loc>\n",
+                f"    <lastmod>{TODAY}</lastmod>\n",
+                "    <changefreq>monthly</changefreq>\n",
+                "    <priority>0.7</priority>\n",
+                "  </url>\n",
+            ]
+    parts.append("</urlset>\n")
+    return "".join(parts)
 
 
 def main():
     cat = catalog()
     feed = feed_index()
     pairs = faqs()
+    guides = guides_manifest()
     products = build_products(cat, feed)
-    block = jsonld(cat, products, pairs)
+    block = jsonld(cat, products, pairs, guides)
 
     new_script = '<script type="application/ld+json">\n' + block + "\n</script>"
     pat = re.compile(r'<script type="application/ld\+json">.*?</script>', re.S)
@@ -382,11 +452,11 @@ def main():
     updated = pat.sub(lambda m: new_script, src, count=1)
 
     open(os.path.join(HERE, "index.html"), "w", encoding="utf-8").write(updated)
-    open(os.path.join(HERE, "llms.txt"), "w", encoding="utf-8").write(llms_txt(cat, pairs, feed))
+    open(os.path.join(HERE, "llms.txt"), "w", encoding="utf-8").write(llms_txt(cat, pairs, feed, guides))
     open(os.path.join(HERE, "robots.txt"), "w", encoding="utf-8").write(robots_txt())
-    open(os.path.join(HERE, "sitemap.xml"), "w", encoding="utf-8").write(sitemap_xml())
+    open(os.path.join(HERE, "sitemap.xml"), "w", encoding="utf-8").write(sitemap_xml(guides))
 
-    print(f"products={len(products)} faqs={len(pairs)} jsonld_bytes={len(block)}")
+    print(f"products={len(products)} faqs={len(pairs)} guides={len(guides)} jsonld_bytes={len(block)}")
 
 
 if __name__ == "__main__":
